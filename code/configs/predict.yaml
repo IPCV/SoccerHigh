@@ -51,7 +51,8 @@ trainer:
   logger: null
   callbacks: null
   enable_checkpointing: False
-  benchmark: True
+  deterministic: True
+  benchmark: False
 
 seed:
   _target_: lightning.fabric.utilities.seed.seed_everything

@@ -41,6 +41,6 @@ enable_model_summary: True
 accumulate_grad_batches: 1
 gradient_clip_val: null
 gradient_clip_algorithm: norm
-deterministic: null
-benchmark: null
+deterministic: True
+benchmark: False
 sync_batchnorm: False
