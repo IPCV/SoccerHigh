@@ -55,7 +55,7 @@ If you use this code or dataset in your research, please cite:
 
 ## 🛡️ License
 
-This dataset is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) license.
+The code and the dataset annotations are licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) license: see [LICENSE](LICENSE). Third-party code keeps its own license: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ---
 
