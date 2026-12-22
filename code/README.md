@@ -42,8 +42,10 @@ code/
 │   ├── dino.py                           # DINO implementation
 │   ├── heads.py                          # Model heads definitions
 │   ├── transnetv2.py                     # TransNetv2 implementation
+│   ├── videomaev2.py                     # VideoMAEv2 implementation (feature extraction)
 ├── scripts/                 
-│   ├── trimm_summary.py                  # Script to compute new summary annotations
+│   ├── extract_videomae_features.py      # Script to extract the VideoMAEv2 frames and features from the videos
+│   ├── trim_summary.py                   # Script to compute new summary annotations
 ├── weights/
 │   ├── Baseline_VideoMAEv2-Giant.ckpt    # Baseline checkpoint using the VideoMAEv2 giant backbone 
 │   ├── Baseline_VideoMAEv2-Small.ckpt    # Baseline checkpoint using the VideoMAEv2 small backbone       
@@ -111,6 +113,24 @@ python3 predict.py checkpoint='weights/checkpoint.ckpt' output_path='file.json' 
 ```
 
 Replace `checkpoint.ckpt`, `file.json` and `games.txt` with the actual file names. Default: [`Baseline_VideoMAEv2-Giant.ckpt`](https://github.com/IPCV/SoccerHigh/blob/main/code/weights/Baseline_VideoMAEv2-Giant.ckpt), `output.json` and `test.txt`
+
+### 4. Feature extraction
+
+The released features can be recomputed, or extracted for new videos, from the SoccerNet [HQ](https://huggingface.co/datasets/SoccerNet/SoccerNet_raw_HQ) videos (`1_HQ.mkv`, `2_HQ.mkv`) placed in each game folder:
+
+```bash
+python3 scripts/extract_videomae_features.py backbone=giant game_list='data/test.txt'
+```
+
+For each half, the script:
+
+1. Decodes the video at **2 fps**, resized to 224 px high (`ffmpeg -vf fps=2,scale=-1:224`), into `{half}_HQ_224p/00001.jpg, ...`
+2. For every frame `i`, takes the clip of the 16 frames `i-8 ... i+7` (8 s, clamped at the borders), center-crops it to 224×224, normalizes it with the dataset statistics, and keeps the VideoMAEv2 pooled feature.
+3. Saves `{half}_HQ_224p_VideoMAEv2_Giant_K710_1408.npy` (`backbone=giant`) or `{half}_HQ_224p_VideoMAEv2_SmallFromGiant_K710_384.npy` (`backbone=small`), with shape `(n_frames, ndim)`.
+
+**Row `i` of the features is second `i / 2` of the HQ video**, the same timeline as the annotations. The trimmed SoccerNet videos (224p, 720p) start `start_time_second` seconds later (see their `video.ini`).
+
+The VideoMAEv2 weights are downloaded from [OpenGVLab/VideoMAE2](https://huggingface.co/OpenGVLab/VideoMAE2), or given with `checkpoint=/path/to/weights.pth`. Other options, such as `games`, `output_dir`, `device`, `batch_size` and `keep_frames`, are in [`configs/scripts/extract_videomae_features.yaml`](configs/scripts/extract_videomae_features.yaml).
 
 ---
 
