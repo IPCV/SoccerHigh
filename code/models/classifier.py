@@ -3,6 +3,8 @@ import hydra
 import lightning.pytorch as pl
 import numpy as np
 
+from omegaconf import DictConfig, ListConfig, OmegaConf
+
 from models.heads import DSNetAFHead
 from evaluation.evaluate import compute_frame_metrics, average_predictions, keyshot_selection, compute_segment_metrics, get_metric_per_match, select_temporal_keyshots, compute_temporal_metrics, compute_shot_mAP, print_evaluation
 
@@ -116,7 +118,17 @@ class SummaryClassifier(pl.LightningModule):
         threshold
     ):
         super().__init__()
-        
+
+        # Store the configuration in the checkpoint (SummaryClassifier.load_from_checkpoint can rebuild the model)
+        # as plain Python types: OmegaConf objects in a checkpoint make torch.load(weights_only=True) fail
+        self.save_hyperparameters({
+            key: OmegaConf.to_container(value, resolve=True) if isinstance(value, (DictConfig, ListConfig)) else value
+            for key, value in dict(
+                input_dim=input_dim, ndim=ndim, encoder=encoder, head=head, loss_fn=loss_fn, optimizer=optimizer,
+                scheduler=scheduler, metrics=metrics, mixup=mixup, evaluate=evaluate, threshold=threshold
+            ).items()
+        })
+
         if input_dim != ndim:
             self.dim_reduction = torch.nn.Linear(
                 in_features = input_dim,
@@ -162,8 +174,10 @@ class SummaryClassifier(pl.LightningModule):
 
 
     def configure_optimizers(self):
-        self.optimizer = hydra.utils.instantiate(self.optimizer, params=self.parameters())
-        self.scheduler = hydra.utils.instantiate(self.scheduler, optimizer=self.optimizer)
+        # _convert_='all' passes plain lists (e.g. AdamW betas) instead of OmegaConf objects, which would be saved
+        # in the optimizer state of the checkpoint
+        self.optimizer = hydra.utils.instantiate(self.optimizer, params=self.parameters(), _convert_='all')
+        self.scheduler = hydra.utils.instantiate(self.scheduler, optimizer=self.optimizer, _convert_='all')
 
         return {
             "optimizer": self.optimizer,
