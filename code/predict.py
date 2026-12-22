@@ -66,7 +66,8 @@ def main(config: DictConfig):
             output=predictions, 
             game_list=trainer.datamodule.predict_dataset.game_list,
             save=config.save_output,
-            fname=config.output_path
+            fname=config.output_path,
+            frame_rate=trainer.datamodule.predict_dataset.dataset_info['frame_rate']
         )
 
 

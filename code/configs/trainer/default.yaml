@@ -1,5 +1,5 @@
 _target_: lightning.pytorch.trainer.Trainer
-accelerator: gpu
+accelerator: auto
 strategy: auto
 devices: auto
 num_nodes: 1

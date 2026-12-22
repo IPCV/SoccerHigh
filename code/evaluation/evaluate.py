@@ -276,7 +276,7 @@ def nms(segments, scores, threshold=0.0):
         # Compute IoU
         intersect =  np.minimum(segments_remaining[1], segment[1]) - np.maximum(segments_remaining[0], segment[0])
         intersect[intersect < 0] = 0
-        union = np.maximum(segments_remaining[0], segment[1]) - np.minimum(segments_remaining[0], segment[0])
+        union = np.maximum(segments_remaining[1], segment[1]) - np.minimum(segments_remaining[0], segment[0])
         union[union <= 0] = 1e-8
         
         iou = intersect / union

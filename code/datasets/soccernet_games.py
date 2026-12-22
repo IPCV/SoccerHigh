@@ -66,11 +66,12 @@ class SoccerNetGames(Dataset):
         else:
             if '.txt' in game_list:
                 with open(game_list, 'r') as file:
-                    if not hasattr(self, 'manual_game_list'):
-                        setattr(self, 'manual_game_list', [line.strip() for line in file])
-                    else:
-                        for line in file:
-                            self.manual_game_list.extend(line.strip())
+                    # One game per line; skip blank lines (e.g. a trailing newline)
+                    games = [line.strip() for line in file if line.strip()]
+                if not hasattr(self, 'manual_game_list'):
+                    setattr(self, 'manual_game_list', games)
+                else:
+                    self.manual_game_list.extend(games)
             else:
                 raise TypeError('Please use a ListConfig or a .txt file to define the games')
     

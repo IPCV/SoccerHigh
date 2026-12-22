@@ -162,8 +162,8 @@ class SoccerNetSummarization(SoccerNetGames):
                 
                 # Convert start and end times to frame indices
                 for segment in segments:
-                    segment['start'] = timestamp2frameidx(segment['start'])
-                    segment['end'] = timestamp2frameidx(segment['end'])
+                    segment['start'] = timestamp2frameidx(segment['start'], self.dataset_info['frame_rate'])
+                    segment['end'] = timestamp2frameidx(segment['end'], self.dataset_info['frame_rate'])
 
                 # Consider not having segments: use an empty interval (end < start) as placeholder, so no frame is
                 # labelled as positive. (0, 0) would label frame 0 as part of the summary
@@ -187,12 +187,14 @@ class SoccerNetSummarization(SoccerNetGames):
 
         frames_dir = self.dataset_info['frames_dir']
 
+        # Every game must exist: skipping one would misalign self.nframes with self.game_list, self.features and
+        # self.intervals, which are all indexed by the position of the game in the list
+        missing = [str(self.data_dir.joinpath(game)) for game in self.game_list if not self.data_dir.joinpath(game).exists()]
+        if missing:
+            raise FileNotFoundError(f"{len(missing)} games of the list do not exist: {missing}")
+
         for game_idx, game in enumerate(self.game_list):
             game_path = self.data_dir.joinpath(game)
-            # Check that the game path exists
-            if not game_path.exists():
-                print(f"Game {game_path} does not exist")
-                continue
             # Read the directory and compute the number of frames per half
             if hasattr(self, 'features'):
                 nframes = {half+1: self.features[game_idx][half].shape[0] for half in range(2)}

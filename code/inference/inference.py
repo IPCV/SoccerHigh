@@ -87,14 +87,14 @@ def keyshot_selection(predictions, dataset, threshold=0.5):
     # Return keyshots map for every match with its intervals and scores
     return keyshots 
 
-def format_output(output, game_list, save=False, fname=None):
-    output = reformat_and_transform_data(output, game_list)
+def format_output(output, game_list, save=False, fname=None, frame_rate=2):
+    output = reformat_and_transform_data(output, game_list, frame_rate)
 
     if save:
         save_to_json(output, fname)
 
 # Combined function to filter, reformat, transform, rename keys, and add empty dicts for missing keys
-def reformat_and_transform_data(data, game_list):
+def reformat_and_transform_data(data, game_list, frame_rate=2):
     transformed = defaultdict(dict)
     
     # Define mappings for 1 and 2 to "1st half" and "2nd half"
@@ -137,7 +137,7 @@ def reformat_and_transform_data(data, game_list):
             section_name = key_mappings.get(inner_key, f"Section {inner_key}")
             
             # Build list of {'segment': ..., 'score': ...} dictionaries
-            segments_scores = [{'segment': (frameidx2timestamp(seg[0]), frameidx2timestamp(seg[1])), 'score': sc} for seg, sc in zip(segment, score)]
+            segments_scores = [{'segment': (frameidx2timestamp(seg[0], frame_rate), frameidx2timestamp(seg[1], frame_rate)), 'score': sc} for seg, sc in zip(segment, score)]
             
             # Assign to transformed dictionary
             transformed[game_name][section_name] = segments_scores

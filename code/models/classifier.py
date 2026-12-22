@@ -93,7 +93,7 @@ class TransformerEncoder(torch.nn.Module):
         x = x + self.pos_encoder(x)
 
         if hasattr(self, 'prob_mask'):
-            random_mask = torch.bernoulli(torch.full((x.shape[0], x.shape[1]), 1 - self.prob_mask)).bool().to('cuda')
+            random_mask = torch.bernoulli(torch.full((x.shape[0], x.shape[1]), 1 - self.prob_mask)).bool().to(x.device)
             x = self.encoder(x, src_key_padding_mask=~random_mask)
         else:
             x = x = self.encoder(x)
