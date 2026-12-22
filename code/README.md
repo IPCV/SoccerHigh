@@ -116,7 +116,7 @@ python3 test.py                          # VideoMAEv2-Giant: weights/Baseline_Vi
 python3 test.py --config-name test_small # VideoMAEv2-Small: weights/Baseline_VideoMAEv2-Small.ckpt
 ```
 
-To evaluate another checkpoint, add `checkpoint='path/to/checkpoint.ckpt'` (use the config of its backbone).
+To evaluate another checkpoint, add `checkpoint='path/to/checkpoint.ckpt'` (use the config of its backbone). The results differ from the paper because of a bug fixed in the evaluation: see the [Errata](../README.md#-errata).
 
 ### 3. Inference
 
