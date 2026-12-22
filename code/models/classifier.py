@@ -514,6 +514,11 @@ class SummaryClassifier(pl.LightningModule):
         return loss
 
     def on_test_epoch_end(self):
+        # Defined up front: without keyshot predictions there are no temporal metrics to report
+        temporal_metrics = {}
+        if not hasattr(self, 'eval_metrics'):
+            self.eval_metrics = {}
+
         if self.trainer.datamodule.test_dataset.dataset_info['stride'] != self.trainer.datamodule.test_dataset.dataset_info['frames_per_window']:
             self.outputs, self.labels = average_predictions(
                 predictions=self.outputs,
