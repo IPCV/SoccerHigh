@@ -1,3 +1,5 @@
+# Training configuration of the released checkpoint weights/Baseline_VideoMAEv2-Giant.ckpt (W&B run 8529pwxt).
+# VideoMAEv2-Small: python3 train.py --config-name train_small
 defaults:
   - /datamodules@datamodule: default
   - /models@model: default
@@ -16,16 +18,18 @@ include_actions: False
 include_cameras: False
 
 model:
-  input_dim: 384
+  input_dim: 1408
   ndim: 256
-  evaluate: False
+  evaluate: True              # log the summarization metrics of the validation split every epoch
+  encoder:
+    dropout: 0.5
   head:
     _target_: models.heads.DSNetAFHead
     ndim: ${..ndim}
     nheads: 2
     num_classes: 1
     weights: [1.0, 0.05]
-  loss_fn: 
+  loss_fn:
   -   _target_: torch.nn.BCEWithLogitsLoss
       _recursive_: True
       weight:
@@ -34,6 +38,12 @@ model:
       reduction: mean
   -   _target_: torch.nn.SmoothL1Loss
       reduction: mean
+  optimizer:
+    lr: 5e-05
+  mixup:
+    _target_: augmentations.mixup.MixUp
+    alpha: 0.3
+    beta: 0.3
 
 datamodule:
   splits: ${splits}
@@ -44,11 +54,11 @@ datamodule:
       frames_dir: 'HQ_224p'
       regression: True
       preload_features:
-        name: videoMAEv2-small
-        filename: HQ_224p_VideoMAEv2_SmallFromGiant_K710_384.npy
+        name: videoMAEv2-giant
+        filename: HQ_224p_VideoMAEv2_Giant_K710_1408.npy
         ndim: ${model.input_dim}
     shuffle: True
-  valid: 
+  valid:
     dataset:
       game_list: ${data_dir}/validation.txt
       filename: ${datamodule.train.dataset.filename}
@@ -64,10 +74,31 @@ datamodule:
   predict: null
 
 trainer:
-  logger: null
-  callbacks: null
-  enable_checkpointing: False
-  benchmark: True
+  max_epochs: 150
+  enable_checkpointing: True
+  # The released runs logged to W&B (lightning.pytorch.loggers.WandbLogger); TensorBoard needs no account
+  logger:
+    _target_: lightning.pytorch.loggers.TensorBoardLogger
+    save_dir: lightning_logs
+    name: videoMAEv2-giant
+  callbacks:
+    - _target_: lightning.pytorch.callbacks.EarlyStopping
+      monitor: valid/loss
+      patience: 50
+      verbose: True
+      mode: min
+      check_finite: True
+    - _target_: lightning.pytorch.callbacks.ModelCheckpoint
+      monitor: valid/loss
+      verbose: True
+      save_top_k: 5
+      save_last: True         # the released Giant checkpoint is the last one (epoch 65, stopped by EarlyStopping)
+      mode: min
+    - _target_: lightning.pytorch.callbacks.LearningRateMonitor
+      logging_interval: epoch
+      log_momentum: False
+  deterministic: True
+  benchmark: False
 
 seed:
   _target_: lightning.fabric.utilities.seed.seed_everything

@@ -20,11 +20,12 @@ code/
 |   ├── models/
 │   |   ├── default.yaml
 |   ├── scripts/
+│   |   ├── extract_videomae_features.yaml
 |   ├── trainer/
 │   |   ├── default.yaml
-|   ├── predict.yaml
-|   ├── test.yaml
-│   ├── train.yaml
+|   ├── predict.yaml                      # VideoMAEv2-Giant (predict_small.yaml: VideoMAEv2-Small)
+|   ├── test.yaml                         # VideoMAEv2-Giant (test_small.yaml: VideoMAEv2-Small)
+│   ├── train.yaml                        # VideoMAEv2-Giant (train_small.yaml: VideoMAEv2-Small)
 ├── datamodules/             
 │   ├── datamodule.py                     # Data module handling datasets and dataloaders
 ├── datasets/                
@@ -95,11 +96,16 @@ All configurations are managed using a [Hydra](https://hydra.cc/), making it eas
 
 ### 1. Training
 
-Train the model using the default configuration (VideoMAEv2-Small features):
+Train the model with the configuration of the released checkpoints:
 
 ```bash
-python3 train.py
+python3 train.py                           # VideoMAEv2-Giant (weights/Baseline_VideoMAEv2-Giant.ckpt)
+python3 train.py --config-name train_small # VideoMAEv2-Small (weights/Baseline_VideoMAEv2-Small.ckpt)
 ```
+
+Both use AdamW (lr 5e-5, weight decay 0.05), MixUp (α = β = 0.3), encoder dropout 0.5, batches of 64 windows of 60 s, and early stopping on the validation loss (patience 50, at most 150 epochs). The released Giant checkpoint is the **last** epoch of its run (65, stopped by early stopping); the released Small checkpoint is its best epoch (48). Checkpoints and TensorBoard logs are saved in `lightning_logs/`.
+
+Training is deterministic (`trainer.deterministic: True`): two runs on the same hardware and software give the same weights. The released checkpoints were trained with `benchmark: True` and `deterministic: null`, so a new run will not match them bit by bit.
 
 ### 2. Testing/Evaluation
 

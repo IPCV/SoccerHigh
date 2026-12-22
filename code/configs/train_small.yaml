@@ -1,0 +1,35 @@
+# Training configuration of the released checkpoint weights/Baseline_VideoMAEv2-Small.ckpt (W&B run nqc0kxaa):
+# python3 train.py --config-name train_small
+defaults:
+  - train
+  - _self_
+
+model:
+  input_dim: 384
+
+datamodule:
+  train:
+    dataset:
+      preload_features:
+        name: videoMAEv2-small
+        filename: HQ_224p_VideoMAEv2_SmallFromGiant_K710_384.npy
+
+trainer:
+  logger:
+    name: videoMAEv2-small
+  callbacks:
+    - _target_: lightning.pytorch.callbacks.EarlyStopping
+      monitor: valid/loss
+      patience: 50
+      verbose: True
+      mode: min
+      check_finite: True
+    - _target_: lightning.pytorch.callbacks.ModelCheckpoint
+      monitor: valid/loss
+      verbose: True
+      save_top_k: 1           # the released Small checkpoint is the best one (epoch 48)
+      save_last: True
+      mode: min
+    - _target_: lightning.pytorch.callbacks.LearningRateMonitor
+      logging_interval: epoch
+      log_momentum: False
