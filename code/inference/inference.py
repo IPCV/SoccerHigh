@@ -48,11 +48,14 @@ def keyshot_selection(predictions, dataset, threshold=0.5):
             if n > 1:
                 # Get the positive examples from the predictions
                 positives = (np.asarray(idx_map[match_idx][half_idx][0]['preds']) > threshold).astype(bool)
-                # Keep the boundaries for the positive predictions only
+                # Keep the boundaries for the positive predictions only. The offsets of the positive frames, one
+                # row (start offset, end offset) per frame. The stacked array has shape (n_offsets, n_positives),
+                # so it must be transposed: reshape((-1, n_offsets)) would pair the start offsets of consecutive
+                # frames (and then their end offsets) with the wrong frames
                 boundaries = np.asarray([
-                    np.expand_dims(np.asarray(idx_map[match_idx][half_idx][1]['preds'])[:, :, i], axis=-1)[positives] 
+                    np.expand_dims(np.asarray(idx_map[match_idx][half_idx][1]['preds'])[:, :, i], axis=-1)[positives]
                     for i in range(np.asarray(idx_map[match_idx][half_idx][1]['preds']).shape[-1])
-                ]).reshape((-1, np.asarray(idx_map[match_idx][half_idx][1]['preds']).shape[-1]))
+                ]).T
                 # Keep the score for the positive predictions only
                 if dataset.dataset_info['predict_center']:
                     if n > 2:
@@ -70,6 +73,10 @@ def keyshot_selection(predictions, dataset, threshold=0.5):
                 # When positive prediction get the segment boundaries and score
                 if boundaries.shape[0] != 0:
                     segments = (np.round(frame_idxs - np.expand_dims(boundaries[:,0], -1)).astype(int), np.round(frame_idxs + np.expand_dims(boundaries[:,1], -1)).astype(int))
+                    # Clip the regressed boundaries to the frames of the half, otherwise they can point before the
+                    # start or after the end of the video (and negative frames become '23:59:59' timestamps)
+                    last_frame = dataset.nframes[match_idx][half_idx] - 1
+                    segments = (np.clip(segments[0], 0, last_frame), np.clip(segments[1], 0, last_frame))
                     if dataset.dataset_info['predict_center']:
                         scores = center_score * np.expand_dims(np.asarray(idx_map[match_idx][half_idx][0]['preds'])[positives], -1)
                     else:
