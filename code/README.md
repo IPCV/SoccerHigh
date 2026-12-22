@@ -20,7 +20,6 @@ code/
 |   ├── models/
 │   |   ├── default.yaml
 |   ├── scripts/
-│   |   ├── trim_summary.yaml
 |   ├── trainer/
 │   |   ├── default.yaml
 |   ├── predict.yaml
@@ -39,13 +38,10 @@ code/
 │   ├── utils.py                          # Helper functions for inference
 ├── models/                  
 │   ├── classifier.py                     # Baseline model implementation
-│   ├── dino.py                           # DINO implementation
 │   ├── heads.py                          # Model heads definitions
-│   ├── transnetv2.py                     # TransNetv2 implementation
 │   ├── videomaev2.py                     # VideoMAEv2 implementation (feature extraction)
 ├── scripts/                 
 │   ├── extract_videomae_features.py      # Script to extract the VideoMAEv2 frames and features from the videos
-│   ├── trim_summary.py                   # Script to compute new summary annotations
 ├── weights/
 │   ├── Baseline_VideoMAEv2-Giant.ckpt    # Baseline checkpoint using the VideoMAEv2 giant backbone 
 │   ├── Baseline_VideoMAEv2-Small.ckpt    # Baseline checkpoint using the VideoMAEv2 small backbone       
