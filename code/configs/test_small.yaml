@@ -1,0 +1,16 @@
+# Test the baseline with the VideoMAEv2-Small backbone: python3 test.py --config-name test_small
+defaults:
+  - test
+  - _self_
+
+checkpoint: weights/Baseline_VideoMAEv2-Small.ckpt
+
+model:
+  input_dim: 384
+
+datamodule:
+  test:
+    dataset:
+      preload_features:
+        name: videoMAEv2-small
+        filename: HQ_224p_VideoMAEv2_SmallFromGiant_K710_384.npy

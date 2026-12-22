@@ -1,0 +1,16 @@
+# Predict with the VideoMAEv2-Small backbone: python3 predict.py --config-name predict_small
+defaults:
+  - predict
+  - _self_
+
+checkpoint: weights/Baseline_VideoMAEv2-Small.ckpt
+
+model:
+  input_dim: 384
+
+datamodule:
+  predict:
+    dataset:
+      preload_features:
+        name: videoMAEv2-small
+        filename: HQ_224p_VideoMAEv2_SmallFromGiant_K710_384.npy

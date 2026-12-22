@@ -12,7 +12,7 @@ stride: 0
 regression: False
 preload_features:
   name: videoMAEv2-small
-  filename: LQ_CenterCrop_16frames_VideoMAEv2_SmallFromGiant_K710_384.npy'
+  filename: HQ_224p_VideoMAEv2_SmallFromGiant_K710_384.npy
   ndim: 384
 init_file: video.ini
 masked: False

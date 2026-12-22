@@ -69,15 +69,26 @@ conda env create -f environment.yml
 conda activate soccerhigh
 ```
 
-**2. Create a symbolic link to the dataset**:
+**2. Download the dataset**:
 
-The code requires a folder named `data` (either a symbolic link or the dataset itself), containing the files from [SoccerHigh](https://github.com/IPCV/SoccerHigh/tree/main/dataset).
+The code requires a folder named `data` inside `code/` (either the dataset itself or a symbolic link to it), with the annotations and the features. Both are on [Hugging Face](https://huggingface.co/datasets/imva-upf/SoccerHigh) (about 22 GB with the two backbones):
+
+```bash
+huggingface-cli download imva-upf/SoccerHigh --repo-type dataset --local-dir data
+```
+
+To download only the features of one backbone, select them with `--include`, e.g. for VideoMAEv2-Giant:
+
+```bash
+huggingface-cli download imva-upf/SoccerHigh --repo-type dataset --local-dir data \
+    --include "*.txt" "*.srt" "*.json" "*_HQ_224p_VideoMAEv2_Giant_K710_1408.npy"
+```
+
+Use `"*_HQ_224p_VideoMAEv2_SmallFromGiant_K710_384.npy"` for VideoMAEv2-Small. If the dataset is already somewhere else, link it instead:
 
 ```bash
 ln -s /path/to/your/dataset data
 ```
-
-Replace `/path/to/your/dataset` with the actual path to your dataset folder.
 
 ---
 
@@ -88,7 +99,7 @@ All configurations are managed using a [Hydra](https://hydra.cc/), making it eas
 
 ### 1. Training
 
-Train the model using the default configuration:
+Train the model using the default configuration (VideoMAEv2-Small features):
 
 ```bash
 python3 train.py
@@ -96,23 +107,25 @@ python3 train.py
 
 ### 2. Testing/Evaluation
 
-Evaluate a trained model checkpoint:
+Evaluate the released checkpoints on the test split:
 
 ```bash
-python3 test.py checkpoint='weights/checkpoint.ckpt'
+python3 test.py                          # VideoMAEv2-Giant: weights/Baseline_VideoMAEv2-Giant.ckpt
+python3 test.py --config-name test_small # VideoMAEv2-Small: weights/Baseline_VideoMAEv2-Small.ckpt
 ```
 
-Replace `checkpoint.ckpt` with the actual checkpoint name. Default: [`Baseline_VideoMAEv2-Giant.ckpt`](https://github.com/IPCV/SoccerHigh/blob/main/code/weights/Baseline_VideoMAEv2-Giant.ckpt)
+To evaluate another checkpoint, add `checkpoint='path/to/checkpoint.ckpt'` (use the config of its backbone).
 
 ### 3. Inference
 
 Run inference on new games:
 
 ```bash
-python3 predict.py checkpoint='weights/checkpoint.ckpt' output_path='file.json' datamodule.predict.dataset.game_list='/data/games.txt'
+python3 predict.py output_path='output.json' datamodule.predict.dataset.game_list='data/games.txt'
+python3 predict.py --config-name predict_small output_path='output.json' datamodule.predict.dataset.game_list='data/games.txt'
 ```
 
-Replace `checkpoint.ckpt`, `file.json` and `games.txt` with the actual file names. Default: [`Baseline_VideoMAEv2-Giant.ckpt`](https://github.com/IPCV/SoccerHigh/blob/main/code/weights/Baseline_VideoMAEv2-Giant.ckpt), `output.json` and `test.txt`
+`games.txt` lists one game folder (`<league>/<season>/<game>`) per line, relative to `data/`. Default: `data/test.txt`. To use another checkpoint, add `checkpoint='path/to/checkpoint.ckpt'`.
 
 ### 4. Feature extraction
 
