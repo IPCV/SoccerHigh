@@ -7,7 +7,6 @@ import torchvision.transforms.v2 as v2
 
 from torch.utils.data import Dataset 
 from pathlib import Path
-from SoccerNet.utils import getListGames
 from tqdm import tqdm
 from PIL import Image
 from typing import Union
@@ -50,6 +49,8 @@ class SoccerNetGames(Dataset):
         if hasattr(self, 'manual_game_list'):
             return self.manual_game_list
         else:
+            # Only needed without a game list (all the configs give one): SoccerNet is an optional dependency
+            from SoccerNet.utils import getListGames
             split, tiny = self.dataset_info['split'], self.dataset_info['tiny']
             return getListGames(split=split) if not tiny else getListGames(split=split)[:tiny]
     

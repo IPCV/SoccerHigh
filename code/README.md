@@ -59,12 +59,14 @@ Before running the code, set up the environment and the dataset path.
 
 **1. Create the Conda environment**:
 
-We provide an `environment.yml` file to install all dependencies:
+We provide an `environment.yml` file (Python 3.10, the packages of `requirements.txt` and ffmpeg) to install all dependencies:
 
 ```bash
 conda env create -f environment.yml
 conda activate soccerhigh
 ```
+
+Without conda, install the same packages with `pip install -r requirements.txt` (Python 3.10; ffmpeg is only needed for the feature extraction). These are the versions used to verify the released results; the checkpoints also load with recent PyTorch versions.
 
 **2. Download the dataset**:
 
