@@ -165,11 +165,12 @@ class SoccerNetSummarization(SoccerNetGames):
                     segment['start'] = timestamp2frameidx(segment['start'])
                     segment['end'] = timestamp2frameidx(segment['end'])
 
-                # Consider not having segments
+                # Consider not having segments: use an empty interval (end < start) as placeholder, so no frame is
+                # labelled as positive. (0, 0) would label frame 0 as part of the summary
                 if not segments:
                     segments.append({
                         'start': 0,
-                        'end': 0,
+                        'end': -1,
                         'idx': 0
                     })
 
@@ -354,11 +355,14 @@ class SoccerNetSummarization(SoccerNetGames):
             'window_end_id': torch.tensor(window_ids[-1])
         }
         
-        # Load features or frames depending on the modality
-        if self.preload_features:
-            imgs = self.features[match_id][half_id][window_ids[0]:window_ids[-1]+1]
-        else:
-            imgs = self.load_frames(self.data_dir.joinpath(self.game_list[match_id]), half_id+1)[window_ids[0]:window_ids[-1]]
+        # Load the pre-extracted features of the window. `self.preload_features` is a method (always truthy), so
+        # check the loaded features instead. The model takes features, not frames: without them it cannot run
+        if not hasattr(self, 'features'):
+            raise RuntimeError(
+                "No features loaded: set `preload_features` in the dataset config. To compute the features of new "
+                "videos use scripts/extract_videomae_features.py"
+            )
+        imgs = self.features[match_id][half_id][window_ids[0]:window_ids[-1]+1]
 
         # Apply last element padding for incomplete clips
         if imgs.shape[0] != self.dataset_info['frames_per_window']:
