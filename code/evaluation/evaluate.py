@@ -223,6 +223,10 @@ def keyshot_selection(predictions, dataset, threshold=0.5, metrics=None):
                 # When positive prediction get the segment boundaries and score
                 if boundaries.shape[0] != 0:
                     segments = (np.round(frame_idxs - np.expand_dims(boundaries[:,0], -1)).astype(int), np.round(frame_idxs + np.expand_dims(boundaries[:,1], -1)).astype(int))
+                    # Clip the regressed boundaries to the frames of the half (as in inference): frames before the
+                    # start or after the end of the video do not exist and must not count as false positives
+                    last_frame = dataset.nframes[match_idx][half_idx] - 1
+                    segments = (np.clip(segments[0], 0, last_frame), np.clip(segments[1], 0, last_frame))
                     if dataset.dataset_info['predict_center']:
                         scores = center_score * np.expand_dims(np.asarray(idx_map[match_idx][half_idx][labels_key]['preds'])[positives], -1)
                     else:
