@@ -124,4 +124,4 @@ If you use this dataset in your research, please cite:
 
 ## 🛡️ License
 
-This dataset is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) license.
+This dataset is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) license: see [LICENSE-CC-BY-NC-SA-4.0](../LICENSE-CC-BY-NC-SA-4.0).
