@@ -70,7 +70,7 @@ Two first halves have an empty `1_intervals.srt` on purpose, because the summary
 |-----|-------------|
 | `UrlLocal` | Path of the game directory. |
 | `UrlYoutube` | URL to the **official YouTube video** of the game summary. |
-| `annotations` | List of annotated segments, each with start and end times (`half - hh:mm:ss.ms`) extracted from SoccerNet `*_HQ.mkv` and a segment ID. |
+| `annotations` | List of annotated segments, each with start and end times (`half - hh:mm:ss.ms`) extracted from SoccerNet `*_HQ.mkv` and a segment ID (see below). |
 | `gameHomeTeam` | Name of the home team. |
 | `gameAwayTeam` | Name of the away team. |
 | `gameDate` | Date and time of the game (`DD/MM/YYYY - HH:MM`). |
@@ -107,6 +107,8 @@ The `.srt` files define summary segments:
 - **First line**: ignored (temporal index).  
 - **Second line**: `start_time --> end_time` with millisecond precision.  
 - **Third line**: `Segment <id>` (annotation label).
+
+The segment ID is the position of the segment in the game's summary video (`UrlYoutube`), counted over both halves: segment 1 is the first clip shown in the summary. Summaries mostly follow the match, so IDs usually increase with time, but a summary can show a clip out of order, and in those games the IDs do not follow match time. The same ID is used in the `.srt` files and in `Labels-summary.json`. In each game the IDs run from 1 to the number of segments, except in `france_ligue-1/2016-2017/2016-08-12 - 21-00 Bastia 0 - 1 Paris SG`, which has no segment 12.
 
 ### 🧾 Example
 Supposing a first half segment:
