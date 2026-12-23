@@ -6,7 +6,7 @@ For each game, a `Labels-summary.json` file is provided, which extends SoccerNet
 At the dataset root, three split files — `train.txt`, `validation.txt`, and `test.txt` — define the games included in each subset used in the paper.
 
 ⚠️ Note: This repository contains only the annotation files. The features have been moved to the Hugging Face page and can be accessed [here](https://huggingface.co/datasets/imva-upf/SoccerHigh).
-The annotated timestamps refer to the untrimmed [HQ](https://huggingface.co/datasets/SoccerNet/SoccerNet_raw_HQ) videos from SoccerNet. For the trimmed SoccerNet videos (224p and 720p), use the `{half}_intervals_trimmed.srt` files instead (see [Trimmed videos](#-trimmed-videos-224p-and-720p)).
+The annotated timestamps refer to the untrimmed [HQ](https://huggingface.co/datasets/SoccerNet/SoccerNet_raw_HQ) videos from SoccerNet. For the trimmed SoccerNet videos (224p and 720p), use the `{half}_intervals_trimmed.srt` files instead (see [Trimmed videos](#%EF%B8%8F-trimmed-videos-224p-and-720p)).
 
 ---
 
