@@ -9,7 +9,7 @@ Paper accepted at the **8th International ACM Workshop on Multimedia Content Ana
 
 ## 📋 Abstract
 
-Video summarization aims to extract key shots from longer videos to produce concise and informative summaries. One of its most common applications is in sports, where highlight reels capture the most important moments of a game, along with notable reactions and specific contextual events. Automatic summary generation can support video editors in the sports media industry by reducing the time and effort required to identify key segments. However, the lack of publicly available datasets poses a challenge in developing robust models for sports highlight generation. In this paper, we address this gap by introducing a curated dataset for soccer video summarization, designed to serve as a benchmark for the task. The dataset includes shot boundaries for 237 matches from the Spanish, French, and Italian leagues, using broadcast footage sourced from the SoccerNet dataset. Alongside the dataset, we propose a baseline model specifically designed for this task, which achieves an F1 score of 0.3956 in the test set (0.4118 with the corrected evaluation, see [Errata](#-errata)). Furthermore, we propose a new metric constrained by the length of each target summary, enabling a more objective evaluation of the generated content.
+Video summarization aims to extract key shots from longer videos to produce concise and informative summaries. One of its most common applications is in sports, where highlight reels capture the most important moments of a game, along with notable reactions and specific contextual events. Automatic summary generation can support video editors in the sports media industry by reducing the time and effort required to identify key segments. However, the lack of publicly available datasets poses a challenge in developing robust models for sports highlight generation. In this paper, we address this gap by introducing a curated dataset for soccer video summarization, designed to serve as a benchmark for the task. The dataset includes shot boundaries for 237 matches from the Spanish, French, and Italian leagues, using broadcast footage sourced from the SoccerNet dataset. Alongside the dataset, we propose a baseline model specifically designed for this task, which achieves an F1 score of 0.3956 in the test set. Furthermore, we propose a new metric constrained by the length of each target summary, enabling a more objective evaluation of the generated content.
 
 👉 **SoccerHigh** is the first large-scale benchmark dataset for **automatic soccer video summarization**.
 
@@ -30,24 +30,16 @@ To run the baseline model, check the code [README](https://github.com/IPCV/Socce
 
 ---
 
-## 📝 Errata
+## 📊 Results
 
-After publication, we found bugs in the evaluation code of the baseline (fixed in [`23f7c64`](https://github.com/IPCV/SoccerHigh/commit/23f7c64)):
+Results of the released checkpoints on the test split, with the current evaluation code (`code/test.py`):
 
-- The predicted start and end offsets of the positive frames were paired with the wrong frames, which split or shifted the predicted segments.
-- Halves without any frame above the threshold were left out, so their ground-truth frames were not counted as false negatives.
-- The length-constrained selection (@T) skipped halves with exactly two predicted segments and could return segments that had not been selected.
+| Backbone | Precision | Recall | F1 | F1@T |
+|---|---|---|---|---|
+| VideoMAEv2-Giant | 0.5184 | 0.3416 | 0.4118 | 0.3946 |
+| VideoMAEv2-Small | 0.4893 | 0.2837 | 0.3592 | 0.3516 |
 
-The released checkpoints and the dataset are unchanged; only the evaluation of the predictions changed. Results on the test split:
-
-| Backbone | Evaluation | Precision | Recall | F1 | F1@T |
-|---|---|---|---|---|---|
-| VideoMAEv2-Giant | Paper | 0.4794 | 0.3367 | 0.3956 | 0.3882 |
-| VideoMAEv2-Giant | **Corrected** | **0.5184** | **0.3416** | **0.4118** | **0.3946** |
-| VideoMAEv2-Small | Paper | 0.4421 | 0.2799 | 0.3428 | 0.3344 |
-| VideoMAEv2-Small | **Corrected** | **0.4893** | **0.2837** | **0.3592** | **0.3516** |
-
-`code/test.py` gives the corrected results. To reproduce the paper results, use the evaluation code of commit [`a0d9bfa`](https://github.com/IPCV/SoccerHigh/tree/a0d9bfa); results can vary in the fourth decimal across hardware.
+These are higher than in the paper (F1 0.3956 for Giant) because of a bug fixed in the evaluation in [`23f7c64`](https://github.com/IPCV/SoccerHigh/commit/23f7c64); the checkpoints are the same. The evaluation code of [`a0d9bfa`](https://github.com/IPCV/SoccerHigh/tree/a0d9bfa) reproduces the paper results.
 
 ---
 
@@ -76,7 +68,10 @@ If you use this code or dataset in your research, please cite:
 
 ## 🛡️ License
 
-The code and the dataset annotations are licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) license: see [LICENSE](LICENSE). Third-party code keeps its own license: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+- **Code**: MIT license, see [LICENSE](LICENSE).
+- **Dataset annotations** (`dataset/`) and **model checkpoints** (`code/weights/`): Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0), see [LICENSE-CC-BY-NC-SA-4.0](LICENSE-CC-BY-NC-SA-4.0).
+- Third-party code keeps its own license: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+- The SoccerNet videos are not part of this repository; their use is subject to the SoccerNet terms.
 
 ---
 

@@ -118,7 +118,7 @@ python3 test.py                          # VideoMAEv2-Giant: weights/Baseline_Vi
 python3 test.py --config-name test_small # VideoMAEv2-Small: weights/Baseline_VideoMAEv2-Small.ckpt
 ```
 
-To evaluate another checkpoint, add `checkpoint='path/to/checkpoint.ckpt'` (use the config of its backbone). The results differ from the paper because of a bug fixed in the evaluation: see the [Errata](../README.md#-errata).
+To evaluate another checkpoint, add `checkpoint='path/to/checkpoint.ckpt'` (use the config of its backbone). The results differ from the paper because of a bug fixed in the evaluation: see [Results](../README.md#-results).
 
 ### 3. Inference
 
@@ -186,4 +186,4 @@ If you use this code for a scientific publication, please reference the original
 
 ## 🛡️ License
 
-This code is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) license.
+This code is licensed under the MIT license: see [LICENSE](../LICENSE). The model checkpoints in `weights/` are licensed under CC BY-NC-SA 4.0: see [LICENSE-CC-BY-NC-SA-4.0](../LICENSE-CC-BY-NC-SA-4.0).
