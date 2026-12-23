@@ -14,6 +14,7 @@ overwrite_frames: False
 keep_frames: True           # False: delete the frames extracted by this run once its features are saved
 
 # Features: one clip of 16 frames (frames i-8 ... i+7) per frame i, center-cropped to 224x224
+# decoder: library that reads the JPG frames (cv2 | pil), the one used for the released features of each backbone
 backbone: giant             # giant | small
 backbones:
   giant:
@@ -21,11 +22,13 @@ backbones:
     repo_file: mae-g/vit_g_hybrid_pt_1200e_k710_ft.pth
     ndim: 1408
     filename: HQ_224p_VideoMAEv2_Giant_K710_1408.npy
+    decoder: cv2
   small:
     model: vit_small_patch16_224
     repo_file: distill/vit_s_k710_dl_from_giant.pth
     ndim: 384
     filename: HQ_224p_VideoMAEv2_SmallFromGiant_K710_384.npy
+    decoder: pil
 checkpoint: null            # local .pth; when null it is downloaded from huggingface.co/OpenGVLab/VideoMAE2
 clip_length: 16
 crop_size: 224

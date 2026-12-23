@@ -5,7 +5,9 @@ For each half of each game:
   1. Decode `{half}_HQ.mkv` at 2 fps, resized to 224 px high, into `{half}_HQ_224p/00001.jpg, 00002.jpg, ...`
   2. For every frame i, feed VideoMAEv2 the clip of the 16 frames i-8 ... i+7 (8 s at 2 fps; indices outside the
      half are clamped to its first or last frame), center-cropped to 224x224, and keep its pooled feature
-     (`fc_norm` of the mean of the tokens, the classification head removed).
+     (`fc_norm` of the mean of the tokens, the classification head removed). The frames are decoded with OpenCV
+     for Giant and with PIL for Small, as for the released features: the two JPEG decoders give slightly different
+     pixels, and Giant's features change noticeably with them.
   3. Save `{half}_HQ_224p_VideoMAEv2_Giant_K710_1408.npy` (or `..._SmallFromGiant_K710_384.npy`): an array of shape
      (n_frames, ndim) in float32.
 
@@ -23,6 +25,7 @@ import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+import cv2
 import hydra
 import numpy as np
 import torch
@@ -63,13 +66,16 @@ def extract_frames(video: Path, frames_dir: Path, frame_rate: int, height: int):
     tmp_dir.rename(frames_dir)
 
 
-def load_frames(frames_dir: Path, crop_size: int, num_workers: int) -> torch.Tensor:
+def load_frames(frames_dir: Path, crop_size: int, num_workers: int, decoder: str = 'pil') -> torch.Tensor:
     # Sort numerically: frame k (1-based file name) is time (k-1) / frame_rate
     files = sorted(frames_dir.glob('*.jpg'), key=lambda f: int(f.stem))
     if not files:
         raise FileNotFoundError(f'No .jpg frames in {frames_dir}')
 
     def load(fpath):
+        if decoder == 'cv2':
+            img = cv2.cvtColor(cv2.imread(str(fpath)), cv2.COLOR_BGR2RGB)
+            return TF.center_crop(torch.from_numpy(img).permute(2, 0, 1), crop_size)
         with Image.open(fpath) as img:
             return TF.pil_to_tensor(TF.center_crop(img.convert('RGB'), crop_size))
 
@@ -128,6 +134,8 @@ def main(config: DictConfig):
     if config.backbone not in config.backbones:
         raise ValueError(f'Unknown backbone {config.backbone}, use one of {list(config.backbones.keys())}')
     spec = config.backbones[config.backbone]
+    if spec.decoder not in ('cv2', 'pil'):
+        raise ValueError(f'Unknown decoder {spec.decoder}, use cv2 or pil')
     device = torch.device(config.device)
     data_dir = Path(config.data_dir)
     games = read_games(config)
@@ -156,7 +164,7 @@ def main(config: DictConfig):
                     logger.info(f'Extracting frames of {video}')
                     extract_frames(video, frames_dir, config.frame_rate, config.frame_height)
                     created_frames = True
-                frames = load_frames(frames_dir, config.crop_size, config.num_workers)
+                frames = load_frames(frames_dir, config.crop_size, config.num_workers, spec.decoder)
 
                 # 2. One feature per frame
                 if model is None:

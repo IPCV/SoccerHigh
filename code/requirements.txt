@@ -15,4 +15,5 @@ setuptools<82              # lightning 2.3.3 imports pkg_resources, removed in s
 
 # Feature extraction (scripts/extract_videomae_features.py, which also needs ffmpeg) and dataset download
 timm==1.0.11
+opencv-python-headless==4.11.0.86   # 4.12 needs numpy 2; 4.11 decodes the frames identically
 huggingface-hub==0.24.6
