@@ -6,8 +6,10 @@ For each half of each game:
   2. For every frame i, feed VideoMAEv2 the clip of the 16 frames i-8 ... i+7 (8 s at 2 fps; indices outside the
      half are clamped to its first or last frame), center-cropped to 224x224, and keep its pooled feature
      (`fc_norm` of the mean of the tokens, the classification head removed). The frames are decoded with OpenCV
-     for Giant and with PIL for Small, as for the released features: the two JPEG decoders give slightly different
-     pixels, and Giant's features change noticeably with them.
+     for Giant and with PIL for Small, as for the released features: the JPEG decoders give slightly different
+     pixels, and Giant's features change noticeably with them. The released Small features were decoded by a PIL
+     built with IJG libjpeg 9; current PIL builds use libjpeg-turbo, like OpenCV, so re-extracted Small features
+     differ slightly from the released ones (cosine similarity >= 0.999).
   3. Save `{half}_HQ_224p_VideoMAEv2_Giant_K710_1408.npy` (or `..._SmallFromGiant_K710_384.npy`): an array of shape
      (n_frames, ndim) in float32.
 

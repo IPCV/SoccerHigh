@@ -177,7 +177,9 @@ class SummaryClassifier(pl.LightningModule):
         # _convert_='all' passes plain lists (e.g. AdamW betas) instead of OmegaConf objects, which would be saved
         # in the optimizer state of the checkpoint
         self.optimizer = hydra.utils.instantiate(self.optimizer, params=self.parameters(), _convert_='all')
-        self.scheduler = hydra.utils.instantiate(self.scheduler, optimizer=self.optimizer, _convert_='all')
+        # torch no longer accepts the schedulers' verbose argument, which the released checkpoints still store
+        scheduler = {key: value for key, value in dict(self.scheduler).items() if key != 'verbose'}
+        self.scheduler = hydra.utils.instantiate(scheduler, optimizer=self.optimizer, _convert_='all')
 
         return {
             "optimizer": self.optimizer,

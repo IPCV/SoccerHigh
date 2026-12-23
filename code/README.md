@@ -60,14 +60,14 @@ Before running the code, set up the environment and the dataset path.
 
 **1. Create the Conda environment**:
 
-We provide an `environment.yml` file (Python 3.10, the packages of `requirements.txt` and ffmpeg) to install all dependencies:
+We provide an `environment.yml` file (Python 3.12, the packages of `requirements.txt` and ffmpeg) to install all dependencies:
 
 ```bash
 conda env create -f environment.yml
 conda activate soccerhigh
 ```
 
-Without conda, install the same packages with `pip install -r requirements.txt` (Python 3.10; ffmpeg is only needed for the feature extraction). These are the versions used to verify the released results; the checkpoints also load with recent PyTorch versions.
+Without conda, install the same packages with `pip install -r requirements.txt` (Python 3.12; ffmpeg is only needed for the feature extraction). The [results](../README.md#-results) were measured with older versions (Python 3.10, PyTorch 2.4.1); with these, on CPU, the predicted segments are the same and some metrics differ by 0.0001.
 
 **2. Download the dataset**:
 
@@ -151,7 +151,7 @@ python3 scripts/extract_videomae_features.py backbone=giant game_list='data/test
 For each half, the script:
 
 1. Decodes the video at **2 fps**, resized to 224 px high (`ffmpeg -vf fps=2,scale=-1:224`), into `{half}_HQ_224p/00001.jpg, ...`
-2. For every frame `i`, takes the clip of the 16 frames `i-8 ... i+7` (8 s, clamped at the borders), center-crops it to 224×224, normalizes it with the dataset statistics, and keeps the VideoMAEv2 pooled feature. The frames are read with OpenCV for Giant and with PIL for Small, as for the released features (`decoder` in the config).
+2. For every frame `i`, takes the clip of the 16 frames `i-8 ... i+7` (8 s, clamped at the borders), center-crops it to 224×224, normalizes it with the dataset statistics, and keeps the VideoMAEv2 pooled feature. The frames are read with OpenCV for Giant and with PIL for Small, as for the released features (`decoder` in the config). The released Small features were decoded by a PIL built with IJG libjpeg 9; current PIL and OpenCV builds use libjpeg-turbo, which decodes about 0.7% of the pixels differently, so re-extracted Small features differ slightly from the released ones (cosine similarity ≥ 0.999). Giant's features match the released ones.
 3. Saves `{half}_HQ_224p_VideoMAEv2_Giant_K710_1408.npy` (`backbone=giant`) or `{half}_HQ_224p_VideoMAEv2_SmallFromGiant_K710_384.npy` (`backbone=small`), with shape `(n_frames, ndim)`.
 
 **Row `i` of the features is second `i / 2` of the HQ video**, the same timeline as the annotations. The trimmed SoccerNet videos (224p, 720p) start `trimmedVideos.{half}.startSecond` seconds later (in `Labels-summary.json`); their annotations are in `{half}_intervals_trimmed.srt` (see the [dataset README](../dataset/README.md#%EF%B8%8F-trimmed-videos-224p-and-720p)).

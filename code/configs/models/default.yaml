@@ -43,7 +43,6 @@ optimizer:
 scheduler:
   _target_: torch.optim.lr_scheduler.ReduceLROnPlateau
   mode: min
-  verbose: True
   patience: 6
 
 metrics:
