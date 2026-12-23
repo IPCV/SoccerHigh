@@ -54,6 +54,8 @@ dataset/
 - **`Labels-summary.json`**  
   Metadata describing the game (teams, date, score, video URLs, and annotations).
 
+Two first halves have an empty `1_intervals.srt` on purpose, because the summary of these games only shows highlights of the second half: `spain_laliga/2016-2017/2016-11-27 - 22-45 Real Sociedad 1 - 1 Barcelona` and `spain_laliga/2016-2017/2016-12-10 - 22-45 Real Madrid 3 - 2 Dep. La Coruna` (both in the training split).
+
 ---
 
 ## 🏷️ Labels Metadata
