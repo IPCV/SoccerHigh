@@ -64,8 +64,8 @@
     },
     {
       "id": 13,
-      "start": "1 - 00:40:00.800",
-      "end": "1 - 00:40:00.800"
+      "start": "1 - 00:40:04.000",
+      "end": "1 - 00:40:07.500"
     },
     {
       "id": 14,
@@ -137,5 +137,5 @@
   "gameDate": "14/05/2016 - 18:00",
   "gameHomeTeam": "Dep. La Coruna",
   "gameScore": "0 - 2",
-  "summaryLength": "03:06"
+  "summaryLength": "03:10"
 }
