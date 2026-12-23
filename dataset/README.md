@@ -108,7 +108,7 @@ The `.srt` files define summary segments:
 - **Second line**: `start_time --> end_time` with millisecond precision.  
 - **Third line**: `Segment <id>` (annotation label).
 
-The segment ID is the position of the segment in the game's summary video (`UrlYoutube`), counted over both halves: segment 1 is the first clip shown in the summary. Summaries mostly follow the match, so IDs usually increase with time, but a summary can show a clip out of order, and in those games the IDs do not follow match time. The same ID is used in the `.srt` files and in `Labels-summary.json`. In each game the IDs run from 1 to the number of segments, except in `france_ligue-1/2016-2017/2016-08-12 - 21-00 Bastia 0 - 1 Paris SG`, which has no segment 12.
+The segment ID is the position of the segment in the game's summary video (`UrlYoutube`), counted over both halves: segment 1 is the first clip shown in the summary. Summaries mostly follow the match, so IDs usually increase with time, but a summary can show a clip out of order, and in those games the IDs do not follow match time. The same ID is used in the `.srt` files and in `Labels-summary.json`. In each game the IDs run from 1 to the number of segments.
 
 ### 🧾 Example
 Supposing a first half segment:
