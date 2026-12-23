@@ -121,6 +121,9 @@ permalink: /
     <p class="lead" style="text-align: justify;">
         The raw videos are not included: they are the HQ videos of <a target="_blank" href="https://huggingface.co/datasets/SoccerNet/SoccerNet_raw_HQ">SoccerNet</a>, which require an access request. The <a target="_blank" href="https://huggingface.co/imva-upf/SoccerHigh">checkpoints</a> of the baseline model and the instructions to train, evaluate and extract the features are in the <a target="_blank" href="https://github.com/IPCV/SoccerHigh/tree/main/code">code README</a>.
     </p>
+    <p class="lead" style="text-align: justify;">
+        The annotations refer to the untrimmed HQ videos. If you only have the trimmed SoccerNet videos (224p or 720p), use the <code>{half}_intervals_trimmed.srt</code> files, which follow their timeline. These videos leave out part of the pre-match and post-match footage, so about a quarter of the segments are not in them, and results on the trimmed annotations are not comparable with the benchmark. See <a target="_blank" href="https://github.com/IPCV/SoccerHigh/tree/main/dataset#%EF%B8%8F-trimmed-videos-224p-and-720p">Trimmed videos</a>.
+    </p>
     </section>
 
     <br>
