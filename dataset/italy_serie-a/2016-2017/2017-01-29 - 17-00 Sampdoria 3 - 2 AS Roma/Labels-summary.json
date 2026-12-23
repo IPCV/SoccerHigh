@@ -137,5 +137,15 @@
   "gameDate": "29/01/2017 - 17:00",
   "gameHomeTeam": "Sampdoria",
   "gameScore": "3 - 2",
-  "summaryLength": "03:30"
+  "summaryLength": "03:30",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 120.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 206.0,
+      "durationSecond": 2787.0
+    }
+  }
 }

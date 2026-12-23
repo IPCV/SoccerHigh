@@ -152,5 +152,15 @@
   "gameDate": "02/05/2015 - 19:00",
   "gameHomeTeam": "Atl. Madrid",
   "gameScore": "0 - 0",
-  "summaryLength": "05:17"
+  "summaryLength": "05:17",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 48.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 75.0,
+      "durationSecond": 2885.0
+    }
+  }
 }

@@ -82,5 +82,15 @@
   "gameDate": "19/11/2016 - 22:45",
   "gameHomeTeam": "Atl. Madrid",
   "gameScore": "0 - 3",
-  "summaryLength": "01:46"
+  "summaryLength": "01:46",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 548.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 73.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

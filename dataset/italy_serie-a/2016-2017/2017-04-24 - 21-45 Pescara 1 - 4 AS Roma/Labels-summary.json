@@ -177,5 +177,15 @@
   "gameDate": "24/04/2017 - 21:45",
   "gameHomeTeam": "Pescara",
   "gameScore": "1 - 4",
-  "summaryLength": "03:51"
+  "summaryLength": "03:51",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 266.0,
+      "durationSecond": 2741.0
+    },
+    "2": {
+      "startSecond": 302.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

@@ -197,5 +197,15 @@
   "gameDate": "02/05/2015 - 17:00",
   "gameHomeTeam": "Cordoba",
   "gameScore": "0 - 8",
-  "summaryLength": "06:13"
+  "summaryLength": "06:13",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 31.0,
+      "durationSecond": 2874.0
+    },
+    "2": {
+      "startSecond": 21.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

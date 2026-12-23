@@ -182,5 +182,15 @@
   "gameDate": "17/05/2015 - 20:00",
   "gameHomeTeam": "Espanyol",
   "gameScore": "1 - 4",
-  "summaryLength": "05:38"
+  "summaryLength": "05:38",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 509.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 41.0,
+      "durationSecond": 2764.0
+    }
+  }
 }

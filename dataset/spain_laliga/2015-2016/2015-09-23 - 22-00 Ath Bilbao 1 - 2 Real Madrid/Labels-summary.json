@@ -107,5 +107,15 @@
   "gameDate": "23/09/2015 - 22:00",
   "gameHomeTeam": "Ath Bilbao",
   "gameScore": "1 - 2",
-  "summaryLength": "02:48"
+  "summaryLength": "02:48",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 650.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 43.0,
+      "durationSecond": 2758.0
+    }
+  }
 }

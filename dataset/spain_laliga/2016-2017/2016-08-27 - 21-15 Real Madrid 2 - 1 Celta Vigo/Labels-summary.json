@@ -47,5 +47,15 @@
   "gameDate": "27/08/2016 - 21:15",
   "gameHomeTeam": "Real Madrid",
   "gameScore": "2 - 1",
-  "summaryLength": "01:37"
+  "summaryLength": "01:37",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 468.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 57.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

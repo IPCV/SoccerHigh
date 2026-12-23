@@ -262,5 +262,15 @@
   "gameDate": "26/04/2015 - 16:00",
   "gameHomeTeam": "Torino",
   "gameScore": "2 - 1",
-  "summaryLength": "04:02"
+  "summaryLength": "04:02",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 464.0,
+      "durationSecond": 2711.0
+    },
+    "2": {
+      "startSecond": 58.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

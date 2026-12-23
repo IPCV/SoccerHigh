@@ -147,5 +147,15 @@
   "gameDate": "14/02/2015 - 20:00",
   "gameHomeTeam": "Real Madrid",
   "gameScore": "2 - 0",
-  "summaryLength": "04:38"
+  "summaryLength": "04:38",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 67.0,
+      "durationSecond": 2725.36
+    },
+    "2": {
+      "startSecond": 52.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

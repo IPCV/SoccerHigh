@@ -197,5 +197,15 @@
   "gameDate": "23/05/2015 - 21:30",
   "gameHomeTeam": "Real Madrid",
   "gameScore": "7 - 3",
-  "summaryLength": "06:30"
+  "summaryLength": "06:30",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 330.0,
+      "durationSecond": 2755.0
+    },
+    "2": {
+      "startSecond": 22.0,
+      "durationSecond": 2737.0
+    }
+  }
 }

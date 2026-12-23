@@ -172,5 +172,15 @@
   "gameDate": "09/04/2017 - 21:45",
   "gameHomeTeam": "Lazio",
   "gameScore": "0 - 3",
-  "summaryLength": "04:01"
+  "summaryLength": "04:01",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 312.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 209.0,
+      "durationSecond": 2831.0
+    }
+  }
 }

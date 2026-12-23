@@ -242,5 +242,15 @@
   "gameDate": "25/04/2015 - 19:00",
   "gameHomeTeam": "Udinese",
   "gameScore": "2 - 1",
-  "summaryLength": "03:58"
+  "summaryLength": "03:58",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 198.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 60.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

@@ -67,5 +67,15 @@
   "gameDate": "29/04/2017 - 21:45",
   "gameHomeTeam": "Espanyol",
   "gameScore": "0 - 3",
-  "summaryLength": "01:36"
+  "summaryLength": "01:36",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 384.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 147.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

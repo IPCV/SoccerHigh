@@ -6,7 +6,7 @@ For each game, a `Labels-summary.json` file is provided, which extends SoccerNet
 At the dataset root, three split files — `train.txt`, `validation.txt`, and `test.txt` — define the games included in each subset used in the paper.
 
 ⚠️ Note: This repository contains only the annotation files. The features have been moved to the Hugging Face page and can be accessed [here](https://huggingface.co/datasets/imva-upf/SoccerHigh).
-The annotated timestamps refer to the [HQ](https://huggingface.co/datasets/SoccerNet/SoccerNet_raw_HQ) videos from SoccerNet. If you use other versions, please take into account the `video.ini` files provided in the SoccerNet package to apply the appropriate temporal offset.
+The annotated timestamps refer to the untrimmed [HQ](https://huggingface.co/datasets/SoccerNet/SoccerNet_raw_HQ) videos from SoccerNet. For the trimmed SoccerNet videos (224p and 720p), use the `{half}_intervals_trimmed.srt` files instead (see [Trimmed videos](#-trimmed-videos-224p-and-720p)).
 
 ---
 
@@ -42,6 +42,9 @@ dataset/
 - **`1_intervals.srt`**  
   Annotated temporal segments for the first half in `.srt` format.  
 
+- **`1_intervals_trimmed.srt`**  
+  The same segments on the timeline of the trimmed first-half video (`1_224p.mkv`, `1_720p.mkv`).
+
 - **`2_HQ_224p_VideoMAEv2_Giant_K710_1408.npy`**  
   Frame features from the game's second half, extracted with the [VideoMAEv2-Giant](https://huggingface.co/OpenGVLab/VideoMAE2/tree/main/mae-g) backbone.
 
@@ -50,6 +53,9 @@ dataset/
 
 - **`2_intervals.srt`**  
   Annotated temporal segments for the second half in `.srt` format.
+
+- **`2_intervals_trimmed.srt`**  
+  The same segments on the timeline of the trimmed second-half video (`2_224p.mkv`, `2_720p.mkv`).
 
 - **`Labels-summary.json`**  
   Metadata describing the game (teams, date, score, video URLs, and annotations).
@@ -70,6 +76,27 @@ Two first halves have an empty `1_intervals.srt` on purpose, because the summary
 | `gameDate` | Date and time of the game (`DD/MM/YYYY - HH:MM`). |
 | `gameScore` | Final score of the game (`home_score - away_score`). |
 | `summaryLength` | Duration of the summary annotations in `mm:ss`. |
+| `trimmedVideos` | For each half (`"1"`, `"2"`), where the trimmed SoccerNet video starts in the HQ video (`startSecond`) and its length (`durationSecond`), in seconds, from SoccerNet's `video.ini`. HQ time = trimmed time + `startSecond`. |
+
+---
+
+## ✂️ Trimmed videos (224p and 720p)
+
+The trimmed SoccerNet videos leave out the pre-match and post-match parts of the HQ videos. `{half}_intervals_trimmed.srt` has the segments of `{half}_intervals.srt` shifted by `-startSecond` and clipped to `[0, durationSecond]`; segments entirely outside the trimmed video are dropped. Each segment keeps its `Segment N` label from the HQ annotations. The files are generated with [`code/scripts/create_trimmed_annotations.py`](../code/scripts/create_trimmed_annotations.py).
+
+The trimmed videos don't contain all the highlights: of the 6076 annotated segments, 4562 are kept (211 of them clipped) and 1514 fall entirely outside the trimmed videos. **Results on the trimmed annotations are not comparable to the benchmark results**, which use the HQ annotations. The released features also follow the HQ timeline, so the trimmed annotations need features extracted from the trimmed videos. With the [extraction script](../code/README.md#4-feature-extraction), from the `code/` folder, give the frames and features their own names so they don't clash with the HQ ones:
+
+```bash
+python3 scripts/extract_videomae_features.py backbone=giant "video='{half}_224p.mkv'" "frames_dir='{half}_224p_frames'" \
+    backbones.giant.filename=224p_VideoMAEv2_Giant_K710_1408.npy
+```
+
+Then test with the trimmed annotations and these features:
+
+```bash
+python3 test.py datamodule.test.dataset.filename=intervals_trimmed.srt \
+    datamodule.test.dataset.preload_features.filename=224p_VideoMAEv2_Giant_K710_1408.npy
+```
 
 ---
 

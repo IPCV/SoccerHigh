@@ -122,5 +122,15 @@
   "gameDate": "03/01/2016 - 22:30",
   "gameHomeTeam": "Valencia",
   "gameScore": "2 - 2",
-  "summaryLength": "03:06"
+  "summaryLength": "03:06",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 589.0,
+      "durationSecond": 2770.0
+    },
+    "2": {
+      "startSecond": 13.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

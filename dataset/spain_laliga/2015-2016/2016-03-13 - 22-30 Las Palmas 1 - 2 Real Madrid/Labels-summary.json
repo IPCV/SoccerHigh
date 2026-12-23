@@ -132,5 +132,15 @@
   "gameDate": "13/03/2016 - 22:30",
   "gameHomeTeam": "Las Palmas",
   "gameScore": "1 - 2",
-  "summaryLength": "03:07"
+  "summaryLength": "03:07",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 549.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 32.0,
+      "durationSecond": 2772.0
+    }
+  }
 }

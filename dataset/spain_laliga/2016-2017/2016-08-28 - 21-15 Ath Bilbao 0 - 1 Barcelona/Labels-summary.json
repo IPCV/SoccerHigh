@@ -62,5 +62,15 @@
   "gameDate": "28/08/2016 - 21:15",
   "gameHomeTeam": "Ath Bilbao",
   "gameScore": "0 - 1",
-  "summaryLength": "01:31"
+  "summaryLength": "01:31",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 371.0,
+      "durationSecond": 2764.0
+    },
+    "2": {
+      "startSecond": 84.0,
+      "durationSecond": 2702.0
+    }
+  }
 }

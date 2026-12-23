@@ -187,5 +187,15 @@
   "gameDate": "29/04/2015 - 21:45",
   "gameHomeTeam": "Juventus",
   "gameScore": "3 - 2",
-  "summaryLength": "03:45"
+  "summaryLength": "03:45",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 302.0,
+      "durationSecond": 2762.0
+    },
+    "2": {
+      "startSecond": 83.0,
+      "durationSecond": 2747.0
+    }
+  }
 }

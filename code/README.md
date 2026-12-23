@@ -43,6 +43,7 @@ code/
 │   ├── videomaev2.py                     # VideoMAEv2 implementation (feature extraction)
 ├── scripts/                 
 │   ├── extract_videomae_features.py      # Script to extract the VideoMAEv2 frames and features from the videos
+│   ├── create_trimmed_annotations.py     # Script to create the annotations of the trimmed 224p/720p videos
 ├── weights/                              # Downloaded from Hugging Face (see Preparation)
 │   ├── Baseline_VideoMAEv2-Giant.ckpt    # Baseline checkpoint using the VideoMAEv2 giant backbone 
 │   ├── Baseline_VideoMAEv2-Small.ckpt    # Baseline checkpoint using the VideoMAEv2 small backbone       
@@ -153,7 +154,7 @@ For each half, the script:
 2. For every frame `i`, takes the clip of the 16 frames `i-8 ... i+7` (8 s, clamped at the borders), center-crops it to 224×224, normalizes it with the dataset statistics, and keeps the VideoMAEv2 pooled feature. The frames are read with OpenCV for Giant and with PIL for Small, as for the released features (`decoder` in the config).
 3. Saves `{half}_HQ_224p_VideoMAEv2_Giant_K710_1408.npy` (`backbone=giant`) or `{half}_HQ_224p_VideoMAEv2_SmallFromGiant_K710_384.npy` (`backbone=small`), with shape `(n_frames, ndim)`.
 
-**Row `i` of the features is second `i / 2` of the HQ video**, the same timeline as the annotations. The trimmed SoccerNet videos (224p, 720p) start `start_time_second` seconds later (see their `video.ini`).
+**Row `i` of the features is second `i / 2` of the HQ video**, the same timeline as the annotations. The trimmed SoccerNet videos (224p, 720p) start `trimmedVideos.{half}.startSecond` seconds later (in `Labels-summary.json`); their annotations are in `{half}_intervals_trimmed.srt` (see the [dataset README](../dataset/README.md#-trimmed-videos-224p-and-720p)).
 
 The VideoMAEv2 weights are downloaded from [OpenGVLab/VideoMAE2](https://huggingface.co/OpenGVLab/VideoMAE2), or given with `checkpoint=/path/to/weights.pth`. Other options, such as `games`, `output_dir`, `device`, `batch_size` and `keep_frames`, are in [`configs/scripts/extract_videomae_features.yaml`](configs/scripts/extract_videomae_features.yaml).
 

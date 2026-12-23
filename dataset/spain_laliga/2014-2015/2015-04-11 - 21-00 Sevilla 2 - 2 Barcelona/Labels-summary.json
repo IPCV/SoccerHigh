@@ -192,5 +192,15 @@
   "gameDate": "11/04/2015 - 21:00",
   "gameHomeTeam": "Sevilla",
   "gameScore": "2 - 2",
-  "summaryLength": "05:05"
+  "summaryLength": "05:05",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 205.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 55.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

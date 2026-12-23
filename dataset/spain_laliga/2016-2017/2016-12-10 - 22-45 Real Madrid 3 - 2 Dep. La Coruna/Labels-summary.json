@@ -72,5 +72,15 @@
   "gameDate": "10/12/2016 - 22:45",
   "gameHomeTeam": "Real Madrid",
   "gameScore": "3 - 2",
-  "summaryLength": "01:39"
+  "summaryLength": "01:39",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 357.0,
+      "durationSecond": 2741.94
+    },
+    "2": {
+      "startSecond": 105.0,
+      "durationSecond": 2873.0
+    }
+  }
 }

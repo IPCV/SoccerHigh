@@ -132,5 +132,15 @@
   "gameDate": "26/11/2016 - 22:45",
   "gameHomeTeam": "Empoli",
   "gameScore": "1 - 4",
-  "summaryLength": "03:45"
+  "summaryLength": "03:45",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 395.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 148.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

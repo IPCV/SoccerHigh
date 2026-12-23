@@ -97,5 +97,15 @@
   "gameDate": "08/11/2015 - 18:00",
   "gameHomeTeam": "Barcelona",
   "gameScore": "3 - 0",
-  "summaryLength": "03:18"
+  "summaryLength": "03:18",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 780.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 917.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

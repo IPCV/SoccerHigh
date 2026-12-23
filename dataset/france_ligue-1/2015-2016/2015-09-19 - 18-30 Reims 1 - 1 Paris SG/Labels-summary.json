@@ -102,5 +102,15 @@
   "gameDate": "19/09/2015 - 18:30",
   "gameHomeTeam": "Reims",
   "gameScore": "1 - 1",
-  "summaryLength": "02:42"
+  "summaryLength": "02:42",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 523.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 559.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

@@ -137,5 +137,15 @@
   "gameDate": "21/08/2016 - 21:45",
   "gameHomeTeam": "Pescara",
   "gameScore": "2 - 2",
-  "summaryLength": "03:57"
+  "summaryLength": "03:57",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 284.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 141.0,
+      "durationSecond": 2840.0
+    }
+  }
 }

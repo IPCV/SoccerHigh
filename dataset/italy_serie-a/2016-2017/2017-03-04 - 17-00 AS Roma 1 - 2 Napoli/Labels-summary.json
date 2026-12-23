@@ -152,5 +152,15 @@
   "gameDate": "04/03/2017 - 17:00",
   "gameHomeTeam": "AS Roma",
   "gameScore": "1 - 2",
-  "summaryLength": "03:55"
+  "summaryLength": "03:55",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 368.0,
+      "durationSecond": 2716.0
+    },
+    "2": {
+      "startSecond": 123.0,
+      "durationSecond": 2957.0
+    }
+  }
 }

@@ -82,5 +82,15 @@
   "gameDate": "01/03/2017 - 23:30",
   "gameHomeTeam": "Real Madrid",
   "gameScore": "3 - 3",
-  "summaryLength": "01:37"
+  "summaryLength": "01:37",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 1309.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 214.0,
+      "durationSecond": 2830.0
+    }
+  }
 }

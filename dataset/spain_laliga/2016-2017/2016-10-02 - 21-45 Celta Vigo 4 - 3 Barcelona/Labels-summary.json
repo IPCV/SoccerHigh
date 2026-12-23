@@ -52,5 +52,15 @@
   "gameDate": "02/10/2016 - 21:45",
   "gameHomeTeam": "Celta Vigo",
   "gameScore": "4 - 3",
-  "summaryLength": "01:31"
+  "summaryLength": "01:31",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 399.0,
+      "durationSecond": 2749.0
+    },
+    "2": {
+      "startSecond": 212.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

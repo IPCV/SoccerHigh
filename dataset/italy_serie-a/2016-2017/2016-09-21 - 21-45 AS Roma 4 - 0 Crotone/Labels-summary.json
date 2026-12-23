@@ -127,5 +127,15 @@
   "gameDate": "21/09/2016 - 21:45",
   "gameHomeTeam": "AS Roma",
   "gameScore": "4 - 0",
-  "summaryLength": "03:27"
+  "summaryLength": "03:27",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 91.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 9.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

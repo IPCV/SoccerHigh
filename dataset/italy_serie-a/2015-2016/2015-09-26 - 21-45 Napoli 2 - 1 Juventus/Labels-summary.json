@@ -187,5 +187,15 @@
   "gameDate": "26/09/2015 - 21:45",
   "gameHomeTeam": "Napoli",
   "gameScore": "2 - 1",
-  "summaryLength": "03:45"
+  "summaryLength": "03:45",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 375.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 87.0,
+      "durationSecond": 2893.0
+    }
+  }
 }

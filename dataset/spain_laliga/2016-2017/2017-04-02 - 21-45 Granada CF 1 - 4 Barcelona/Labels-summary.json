@@ -87,5 +87,15 @@
   "gameDate": "02/04/2017 - 21:45",
   "gameHomeTeam": "Granada CF",
   "gameScore": "1 - 4",
-  "summaryLength": "01:34"
+  "summaryLength": "01:34",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 561.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 104.0,
+      "durationSecond": 2781.0
+    }
+  }
 }

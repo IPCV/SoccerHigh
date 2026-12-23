@@ -42,5 +42,15 @@
   "gameDate": "18/02/2017 - 18:15",
   "gameHomeTeam": "Real Madrid",
   "gameScore": "2 - 0",
-  "summaryLength": "01:35"
+  "summaryLength": "01:35",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 275.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 164.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

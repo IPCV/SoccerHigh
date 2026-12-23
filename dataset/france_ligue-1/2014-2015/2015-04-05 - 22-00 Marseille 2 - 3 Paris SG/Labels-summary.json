@@ -117,5 +117,15 @@
   "gameDate": "05/04/2015 - 22:00",
   "gameHomeTeam": "Marseille",
   "gameScore": "2 - 3",
-  "summaryLength": "03:14"
+  "summaryLength": "03:14",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 330.0,
+      "durationSecond": 2714.0
+    },
+    "2": {
+      "startSecond": 119.0,
+      "durationSecond": 3153.68
+    }
+  }
 }

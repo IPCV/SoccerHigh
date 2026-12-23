@@ -62,5 +62,15 @@
   "gameDate": "19/02/2017 - 22:45",
   "gameHomeTeam": "Barcelona",
   "gameScore": "2 - 1",
-  "summaryLength": "01:35"
+  "summaryLength": "01:35",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 460.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 280.0,
+      "durationSecond": 3052.0
+    }
+  }
 }

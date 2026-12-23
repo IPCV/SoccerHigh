@@ -147,5 +147,15 @@
   "gameDate": "08/01/2017 - 20:00",
   "gameHomeTeam": "AC Milan",
   "gameScore": "1 - 0",
-  "summaryLength": "03:47"
+  "summaryLength": "03:47",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 358.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 177.0,
+      "durationSecond": 2960.0
+    }
+  }
 }

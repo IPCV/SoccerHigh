@@ -152,5 +152,15 @@
   "gameDate": "30/04/2017 - 21:45",
   "gameHomeTeam": "Inter",
   "gameScore": "0 - 1",
-  "summaryLength": "04:14"
+  "summaryLength": "04:14",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 401.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 230.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

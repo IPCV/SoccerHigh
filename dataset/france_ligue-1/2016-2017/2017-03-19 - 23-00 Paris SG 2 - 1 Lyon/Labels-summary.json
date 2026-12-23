@@ -122,5 +122,15 @@
   "gameDate": "19/03/2017 - 23:00",
   "gameHomeTeam": "Paris SG",
   "gameScore": "2 - 1",
-  "summaryLength": "02:56"
+  "summaryLength": "02:56",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 331.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 599.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

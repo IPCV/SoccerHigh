@@ -147,5 +147,15 @@
   "gameDate": "20/03/2016 - 22:30",
   "gameHomeTeam": "Real Madrid",
   "gameScore": "4 - 0",
-  "summaryLength": "03:17"
+  "summaryLength": "03:17",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 488.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 46.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

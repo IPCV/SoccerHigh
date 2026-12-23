@@ -207,5 +207,15 @@
   "gameDate": "20/05/2017 - 19:00",
   "gameHomeTeam": "Chievo",
   "gameScore": "3 - 5",
-  "summaryLength": "04:01"
+  "summaryLength": "04:01",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 235.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 328.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

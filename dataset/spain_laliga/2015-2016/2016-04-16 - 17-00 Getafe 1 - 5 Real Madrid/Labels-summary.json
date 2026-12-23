@@ -117,5 +117,15 @@
   "gameDate": "16/04/2016 - 17:00",
   "gameHomeTeam": "Getafe",
   "gameScore": "1 - 5",
-  "summaryLength": "03:04"
+  "summaryLength": "03:04",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 1785.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 352.0,
+      "durationSecond": 2834.0
+    }
+  }
 }

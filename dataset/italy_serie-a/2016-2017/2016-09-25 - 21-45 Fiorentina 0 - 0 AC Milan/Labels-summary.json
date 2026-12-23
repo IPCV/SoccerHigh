@@ -152,5 +152,15 @@
   "gameDate": "25/09/2016 - 21:45",
   "gameHomeTeam": "Fiorentina",
   "gameScore": "0 - 0",
-  "summaryLength": "03:34"
+  "summaryLength": "03:34",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 266.0,
+      "durationSecond": 2738.0
+    },
+    "2": {
+      "startSecond": 215.0,
+      "durationSecond": 3039.0
+    }
+  }
 }

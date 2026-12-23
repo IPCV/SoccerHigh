@@ -147,5 +147,15 @@
   "gameDate": "02/04/2016 - 21:30",
   "gameHomeTeam": "Barcelona",
   "gameScore": "1 - 2",
-  "summaryLength": "03:11"
+  "summaryLength": "03:11",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 233.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 68.0,
+      "durationSecond": 2766.0
+    }
+  }
 }

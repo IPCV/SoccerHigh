@@ -132,5 +132,15 @@
   "gameDate": "27/11/2016 - 22:45",
   "gameHomeTeam": "Lyon",
   "gameScore": "1 - 2",
-  "summaryLength": "04:04"
+  "summaryLength": "04:04",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 300.0,
+      "durationSecond": 2832.0
+    },
+    "2": {
+      "startSecond": 577.0,
+      "durationSecond": 2875.0
+    }
+  }
 }

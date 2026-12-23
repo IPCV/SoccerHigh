@@ -132,5 +132,15 @@
   "gameDate": "28/08/2016 - 21:45",
   "gameHomeTeam": "Monaco",
   "gameScore": "3 - 1",
-  "summaryLength": "02:45"
+  "summaryLength": "02:45",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 311.0,
+      "durationSecond": 2845.0
+    },
+    "2": {
+      "startSecond": 581.0,
+      "durationSecond": 2816.0
+    }
+  }
 }

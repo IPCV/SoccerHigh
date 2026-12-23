@@ -202,5 +202,15 @@
   "gameDate": "26/10/2016 - 21:45",
   "gameHomeTeam": "Napoli",
   "gameScore": "2 - 0",
-  "summaryLength": "04:05"
+  "summaryLength": "04:05",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 462.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 134.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

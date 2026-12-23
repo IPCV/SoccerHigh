@@ -192,5 +192,15 @@
   "gameDate": "28/04/2015 - 21:00",
   "gameHomeTeam": "Barcelona",
   "gameScore": "6 - 0",
-  "summaryLength": "06:15"
+  "summaryLength": "06:15",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 374.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 7.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

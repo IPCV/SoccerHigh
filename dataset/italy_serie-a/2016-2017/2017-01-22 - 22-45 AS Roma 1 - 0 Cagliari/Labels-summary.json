@@ -157,5 +157,15 @@
   "gameDate": "22/01/2017 - 22:45",
   "gameHomeTeam": "AS Roma",
   "gameScore": "1 - 0",
-  "summaryLength": "03:44"
+  "summaryLength": "03:44",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 307.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 101.0,
+      "durationSecond": 2923.0
+    }
+  }
 }

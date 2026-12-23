@@ -187,5 +187,15 @@
   "gameDate": "16/09/2016 - 21:45",
   "gameHomeTeam": "Sampdoria",
   "gameScore": "0 - 1",
-  "summaryLength": "03:47"
+  "summaryLength": "03:47",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 290.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 115.0,
+      "durationSecond": 3071.0
+    }
+  }
 }

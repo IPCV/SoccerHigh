@@ -72,5 +72,15 @@
   "gameDate": "29/01/2017 - 14:00",
   "gameHomeTeam": "Betis",
   "gameScore": "1 - 1",
-  "summaryLength": "01:33"
+  "summaryLength": "01:33",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 355.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 126.0,
+      "durationSecond": 2742.0
+    }
+  }
 }

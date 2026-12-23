@@ -137,5 +137,15 @@
   "gameDate": "24/09/2016 - 21:45",
   "gameHomeTeam": "Napoli",
   "gameScore": "2 - 0",
-  "summaryLength": "03:35"
+  "summaryLength": "03:35",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 491.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 147.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

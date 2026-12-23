@@ -147,5 +147,15 @@
   "gameDate": "02/04/2017 - 21:45",
   "gameHomeTeam": "Napoli",
   "gameScore": "1 - 1",
-  "summaryLength": "03:53"
+  "summaryLength": "03:53",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 225.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 147.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

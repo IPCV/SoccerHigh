@@ -102,5 +102,15 @@
   "gameDate": "09/01/2016 - 22:30",
   "gameHomeTeam": "Real Madrid",
   "gameScore": "5 - 0",
-  "summaryLength": "02:43"
+  "summaryLength": "02:43",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 364.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 97.0,
+      "durationSecond": 2774.0
+    }
+  }
 }

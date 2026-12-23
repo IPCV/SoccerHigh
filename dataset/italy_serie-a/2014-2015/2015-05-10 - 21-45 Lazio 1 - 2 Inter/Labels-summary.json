@@ -222,5 +222,15 @@
   "gameDate": "10/05/2015 - 21:45",
   "gameHomeTeam": "Lazio",
   "gameScore": "1 - 2",
-  "summaryLength": "04:17"
+  "summaryLength": "04:17",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 210.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 102.0,
+      "durationSecond": 2870.0
+    }
+  }
 }

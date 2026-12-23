@@ -92,5 +92,15 @@
   "gameDate": "29/11/2015 - 18:00",
   "gameHomeTeam": "Eibar",
   "gameScore": "0 - 2",
-  "summaryLength": "02:43"
+  "summaryLength": "02:43",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 276.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 725.0,
+      "durationSecond": 2929.0
+    }
+  }
 }

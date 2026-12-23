@@ -112,5 +112,15 @@
   "gameDate": "23/04/2017 - 21:45",
   "gameHomeTeam": "Real Madrid",
   "gameScore": "2 - 3",
-  "summaryLength": "01:55"
+  "summaryLength": "01:55",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 968.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 277.0,
+      "durationSecond": 2910.0
+    }
+  }
 }

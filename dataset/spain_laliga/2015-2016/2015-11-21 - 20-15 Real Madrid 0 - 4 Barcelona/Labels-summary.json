@@ -117,5 +117,15 @@
   "gameDate": "21/11/2015 - 20:15",
   "gameHomeTeam": "Real Madrid",
   "gameScore": "0 - 4",
-  "summaryLength": "02:41"
+  "summaryLength": "02:41",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 749.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 134.0,
+      "durationSecond": 2849.0
+    }
+  }
 }

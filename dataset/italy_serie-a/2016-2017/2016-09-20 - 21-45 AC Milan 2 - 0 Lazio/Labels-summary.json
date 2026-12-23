@@ -182,5 +182,15 @@
   "gameDate": "20/09/2016 - 21:45",
   "gameHomeTeam": "AC Milan",
   "gameScore": "2 - 0",
-  "summaryLength": "03:58"
+  "summaryLength": "03:58",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 430.0,
+      "durationSecond": 2764.0
+    },
+    "2": {
+      "startSecond": 116.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

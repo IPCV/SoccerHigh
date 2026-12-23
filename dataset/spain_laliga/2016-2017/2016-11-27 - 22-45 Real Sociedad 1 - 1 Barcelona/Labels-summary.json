@@ -52,5 +52,15 @@
   "gameDate": "27/11/2016 - 22:45",
   "gameHomeTeam": "Real Sociedad",
   "gameScore": "1 - 1",
-  "summaryLength": "01:31"
+  "summaryLength": "01:31",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 428.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 104.0,
+      "durationSecond": 2933.0
+    }
+  }
 }

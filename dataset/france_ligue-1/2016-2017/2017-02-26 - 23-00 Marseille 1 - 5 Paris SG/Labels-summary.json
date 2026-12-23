@@ -142,5 +142,15 @@
   "gameDate": "26/02/2017 - 23:00",
   "gameHomeTeam": "Marseille",
   "gameScore": "1 - 5",
-  "summaryLength": "03:14"
+  "summaryLength": "03:14",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 393.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 556.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

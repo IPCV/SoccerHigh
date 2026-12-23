@@ -217,5 +217,15 @@
   "gameDate": "14/05/2017 - 16:00",
   "gameHomeTeam": "Torino",
   "gameScore": "0 - 5",
-  "summaryLength": "04:02"
+  "summaryLength": "04:02",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 401.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 219.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

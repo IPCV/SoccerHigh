@@ -167,5 +167,15 @@
   "gameDate": "23/10/2016 - 16:00",
   "gameHomeTeam": "Crotone",
   "gameScore": "1 - 2",
-  "summaryLength": "03:57"
+  "summaryLength": "03:57",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 264.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 147.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

@@ -62,5 +62,15 @@
   "gameDate": "06/11/2016 - 14:00",
   "gameHomeTeam": "Real Madrid",
   "gameScore": "3 - 0",
-  "summaryLength": "01:42"
+  "summaryLength": "01:42",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 296.0,
+      "durationSecond": 2781.0
+    },
+    "2": {
+      "startSecond": 30.0,
+      "durationSecond": 2802.0
+    }
+  }
 }

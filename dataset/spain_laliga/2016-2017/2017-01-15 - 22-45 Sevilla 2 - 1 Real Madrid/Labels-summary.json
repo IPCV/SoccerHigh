@@ -72,5 +72,15 @@
   "gameDate": "15/01/2017 - 22:45",
   "gameHomeTeam": "Sevilla",
   "gameScore": "2 - 1",
-  "summaryLength": "01:34"
+  "summaryLength": "01:34",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 256.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 121.0,
+      "durationSecond": 2880.0
+    }
+  }
 }

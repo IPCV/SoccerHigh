@@ -167,5 +167,15 @@
   "gameDate": "16/09/2016 - 21:45",
   "gameHomeTeam": "Caen",
   "gameScore": "0 - 6",
-  "summaryLength": "03:49"
+  "summaryLength": "03:49",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 415.0,
+      "durationSecond": 2817.0
+    },
+    "2": {
+      "startSecond": 145.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

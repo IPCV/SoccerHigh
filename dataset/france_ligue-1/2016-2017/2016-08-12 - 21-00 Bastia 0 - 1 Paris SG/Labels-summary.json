@@ -137,5 +137,15 @@
   "gameDate": "12/08/2016 - 21:00",
   "gameHomeTeam": "Bastia",
   "gameScore": "0 - 1",
-  "summaryLength": "03:38"
+  "summaryLength": "03:38",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 600.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 72.0,
+      "durationSecond": 2881.0
+    }
+  }
 }

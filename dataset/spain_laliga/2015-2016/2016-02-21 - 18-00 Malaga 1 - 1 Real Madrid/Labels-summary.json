@@ -162,5 +162,15 @@
   "gameDate": "21/02/2016 - 18:00",
   "gameHomeTeam": "Malaga",
   "gameScore": "1 - 1",
-  "summaryLength": "03:15"
+  "summaryLength": "03:15",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 460.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 69.0,
+      "durationSecond": 2705.0
+    }
+  }
 }

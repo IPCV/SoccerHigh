@@ -242,5 +242,15 @@
   "gameDate": "19/03/2017 - 14:30",
   "gameHomeTeam": "Empoli",
   "gameScore": "2 - 3",
-  "summaryLength": "04:06"
+  "summaryLength": "04:06",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 374.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 122.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

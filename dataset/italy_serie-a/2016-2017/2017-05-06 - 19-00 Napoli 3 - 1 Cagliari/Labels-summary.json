@@ -167,5 +167,15 @@
   "gameDate": "06/05/2017 - 19:00",
   "gameHomeTeam": "Napoli",
   "gameScore": "3 - 1",
-  "summaryLength": "03:56"
+  "summaryLength": "03:56",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 371.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 96.0,
+      "durationSecond": 2845.0
+    }
+  }
 }

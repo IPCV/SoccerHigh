@@ -237,5 +237,15 @@
   "gameDate": "18/04/2015 - 21:00",
   "gameHomeTeam": "Real Madrid",
   "gameScore": "3 - 1",
-  "summaryLength": "06:02"
+  "summaryLength": "06:02",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 358.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 273.0,
+      "durationSecond": 2822.0
+    }
+  }
 }

@@ -147,5 +147,15 @@
   "gameDate": "15/10/2016 - 18:00",
   "gameHomeTeam": "Nancy",
   "gameScore": "1 - 2",
-  "summaryLength": "03:23"
+  "summaryLength": "03:23",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 964.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 285.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

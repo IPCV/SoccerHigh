@@ -107,5 +107,15 @@
   "gameDate": "18/04/2017 - 19:30",
   "gameHomeTeam": "Metz",
   "gameScore": "2 - 3",
-  "summaryLength": "02:49"
+  "summaryLength": "02:49",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 2.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 8.0,
+      "durationSecond": 2940.0
+    }
+  }
 }

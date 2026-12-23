@@ -177,5 +177,15 @@
   "gameDate": "07/05/2017 - 21:45",
   "gameHomeTeam": "AC Milan",
   "gameScore": "1 - 4",
-  "summaryLength": "03:54"
+  "summaryLength": "03:54",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 443.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 74.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

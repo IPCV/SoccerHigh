@@ -87,5 +87,15 @@
   "gameDate": "03/12/2016 - 18:15",
   "gameHomeTeam": "Barcelona",
   "gameScore": "1 - 1",
-  "summaryLength": "02:01"
+  "summaryLength": "02:01",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 288.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 211.0,
+      "durationSecond": 2749.0
+    }
+  }
 }

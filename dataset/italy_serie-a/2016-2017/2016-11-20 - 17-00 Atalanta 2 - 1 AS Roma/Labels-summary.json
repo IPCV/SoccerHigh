@@ -167,5 +167,15 @@
   "gameDate": "20/11/2016 - 17:00",
   "gameHomeTeam": "Atalanta",
   "gameScore": "2 - 1",
-  "summaryLength": "03:50"
+  "summaryLength": "03:50",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 396.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 255.0,
+      "durationSecond": 2892.0
+    }
+  }
 }

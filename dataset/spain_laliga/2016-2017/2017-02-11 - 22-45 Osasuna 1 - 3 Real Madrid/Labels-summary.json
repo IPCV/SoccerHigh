@@ -62,5 +62,15 @@
   "gameDate": "11/02/2017 - 22:45",
   "gameHomeTeam": "Osasuna",
   "gameScore": "1 - 3",
-  "summaryLength": "01:31"
+  "summaryLength": "01:31",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 463.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 143.0,
+      "durationSecond": 2916.0
+    }
+  }
 }

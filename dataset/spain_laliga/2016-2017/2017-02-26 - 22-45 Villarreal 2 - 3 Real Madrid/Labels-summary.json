@@ -97,5 +97,15 @@
   "gameDate": "26/02/2017 - 22:45",
   "gameHomeTeam": "Villarreal",
   "gameScore": "2 - 3",
-  "summaryLength": "01:28"
+  "summaryLength": "01:28",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 255.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 108.0,
+      "durationSecond": 2796.0
+    }
+  }
 }

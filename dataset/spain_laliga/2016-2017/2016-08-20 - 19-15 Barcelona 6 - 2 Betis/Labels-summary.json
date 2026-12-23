@@ -112,5 +112,15 @@
   "gameDate": "20/08/2016 - 19:15",
   "gameHomeTeam": "Barcelona",
   "gameScore": "6 - 2",
-  "summaryLength": "02:37"
+  "summaryLength": "02:37",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 367.0,
+      "durationSecond": 2720.0
+    },
+    "2": {
+      "startSecond": 234.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

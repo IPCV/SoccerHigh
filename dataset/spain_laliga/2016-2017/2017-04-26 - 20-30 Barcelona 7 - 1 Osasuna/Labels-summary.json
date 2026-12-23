@@ -102,5 +102,15 @@
   "gameDate": "26/04/2017 - 20:30",
   "gameHomeTeam": "Barcelona",
   "gameScore": "7 - 1",
-  "summaryLength": "01:44"
+  "summaryLength": "01:44",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 333.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 175.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

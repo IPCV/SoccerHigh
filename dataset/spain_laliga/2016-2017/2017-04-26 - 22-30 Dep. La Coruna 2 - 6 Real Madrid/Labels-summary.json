@@ -102,5 +102,15 @@
   "gameDate": "26/04/2017 - 22:30",
   "gameHomeTeam": "Dep. La Coruna",
   "gameScore": "2 - 6",
-  "summaryLength": "01:46"
+  "summaryLength": "01:46",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 444.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 233.0,
+      "durationSecond": 2890.0
+    }
+  }
 }

@@ -162,5 +162,15 @@
   "gameDate": "15/01/2017 - 17:00",
   "gameHomeTeam": "Udinese",
   "gameScore": "0 - 1",
-  "summaryLength": "03:45"
+  "summaryLength": "03:45",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 204.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 104.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

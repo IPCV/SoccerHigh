@@ -57,5 +57,15 @@
   "gameDate": "14/05/2017 - 21:00",
   "gameHomeTeam": "Las Palmas",
   "gameScore": "1 - 4",
-  "summaryLength": "01:39"
+  "summaryLength": "01:39",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 398.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 58.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

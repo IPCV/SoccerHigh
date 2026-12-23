@@ -247,5 +247,15 @@
   "gameDate": "03/05/2015 - 21:45",
   "gameHomeTeam": "Napoli",
   "gameScore": "3 - 0",
-  "summaryLength": "04:00"
+  "summaryLength": "04:00",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 368.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 86.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

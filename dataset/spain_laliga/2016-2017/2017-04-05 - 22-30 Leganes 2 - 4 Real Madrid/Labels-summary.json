@@ -82,5 +82,15 @@
   "gameDate": "05/04/2017 - 22:30",
   "gameHomeTeam": "Leganes",
   "gameScore": "2 - 4",
-  "summaryLength": "01:37"
+  "summaryLength": "01:37",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 306.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 125.0,
+      "durationSecond": 2712.0
+    }
+  }
 }

@@ -122,5 +122,15 @@
   "gameDate": "24/01/2016 - 22:30",
   "gameHomeTeam": "Betis",
   "gameScore": "1 - 1",
-  "summaryLength": "03:05"
+  "summaryLength": "03:05",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 508.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 91.0,
+      "durationSecond": 2869.0
+    }
+  }
 }

@@ -97,5 +97,15 @@
   "gameDate": "13/12/2015 - 22:30",
   "gameHomeTeam": "Villarreal",
   "gameScore": "1 - 0",
-  "summaryLength": "03:01"
+  "summaryLength": "03:01",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 364.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 22.0,
+      "durationSecond": 2870.0
+    }
+  }
 }

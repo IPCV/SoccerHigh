@@ -82,5 +82,15 @@
   "gameDate": "04/03/2017 - 22:45",
   "gameHomeTeam": "Barcelona",
   "gameScore": "5 - 0",
-  "summaryLength": "01:40"
+  "summaryLength": "01:40",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 542.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 92.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

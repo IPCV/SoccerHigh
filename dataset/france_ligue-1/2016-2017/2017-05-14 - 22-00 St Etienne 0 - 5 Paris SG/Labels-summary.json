@@ -72,5 +72,15 @@
   "gameDate": "14/05/2017 - 22:00",
   "gameHomeTeam": "St Etienne",
   "gameScore": "0 - 5",
-  "summaryLength": "02:13"
+  "summaryLength": "02:13",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 3.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 1.0,
+      "durationSecond": 2751.0
+    }
+  }
 }

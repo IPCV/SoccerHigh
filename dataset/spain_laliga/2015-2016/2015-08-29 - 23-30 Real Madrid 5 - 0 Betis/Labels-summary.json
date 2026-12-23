@@ -112,5 +112,15 @@
   "gameDate": "29/08/2015 - 23:30",
   "gameHomeTeam": "Real Madrid",
   "gameScore": "5 - 0",
-  "summaryLength": "02:54"
+  "summaryLength": "02:54",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 296.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 32.0,
+      "durationSecond": 2825.0
+    }
+  }
 }

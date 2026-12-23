@@ -187,5 +187,15 @@
   "gameDate": "23/05/2015 - 19:30",
   "gameHomeTeam": "Barcelona",
   "gameScore": "2 - 2",
-  "summaryLength": "04:29"
+  "summaryLength": "04:29",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 507.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 1.0,
+      "durationSecond": 3061.0
+    }
+  }
 }

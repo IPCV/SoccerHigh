@@ -62,5 +62,15 @@
   "gameDate": "19/11/2016 - 18:15",
   "gameHomeTeam": "Barcelona",
   "gameScore": "0 - 0",
-  "summaryLength": "01:39"
+  "summaryLength": "01:39",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 253.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 76.0,
+      "durationSecond": 3150.0
+    }
+  }
 }

@@ -102,5 +102,15 @@
   "gameDate": "28/10/2016 - 21:45",
   "gameHomeTeam": "Lille",
   "gameScore": "0 - 1",
-  "summaryLength": "03:02"
+  "summaryLength": "03:02",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 356.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 358.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

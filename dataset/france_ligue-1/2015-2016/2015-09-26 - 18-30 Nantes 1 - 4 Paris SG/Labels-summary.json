@@ -122,5 +122,15 @@
   "gameDate": "26/09/2015 - 18:30",
   "gameHomeTeam": "Nantes",
   "gameScore": "1 - 4",
-  "summaryLength": "03:43"
+  "summaryLength": "03:43",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 163.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 139.0,
+      "durationSecond": 2753.0
+    }
+  }
 }

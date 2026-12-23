@@ -222,5 +222,15 @@
   "gameDate": "25/09/2016 - 13:30",
   "gameHomeTeam": "Torino",
   "gameScore": "3 - 1",
-  "summaryLength": "04:02"
+  "summaryLength": "04:02",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 315.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 273.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

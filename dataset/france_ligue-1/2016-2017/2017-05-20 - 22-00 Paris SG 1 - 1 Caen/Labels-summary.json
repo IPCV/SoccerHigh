@@ -157,5 +157,15 @@
   "gameDate": "20/05/2017 - 22:00",
   "gameHomeTeam": "Paris SG",
   "gameScore": "1 - 1",
-  "summaryLength": "03:54"
+  "summaryLength": "03:54",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 203.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 334.0,
+      "durationSecond": 2776.0
+    }
+  }
 }

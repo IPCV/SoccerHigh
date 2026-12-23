@@ -202,5 +202,15 @@
   "gameDate": "15/01/2017 - 17:00",
   "gameHomeTeam": "Napoli",
   "gameScore": "3 - 1",
-  "summaryLength": "03:47"
+  "summaryLength": "03:47",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 495.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 262.0,
+      "durationSecond": 2970.24
+    }
+  }
 }

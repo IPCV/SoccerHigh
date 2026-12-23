@@ -147,5 +147,15 @@
   "gameDate": "17/12/2016 - 19:00",
   "gameHomeTeam": "Guingamp",
   "gameScore": "2 - 1",
-  "summaryLength": "03:16"
+  "summaryLength": "03:16",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 477.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 346.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

@@ -147,5 +147,15 @@
   "gameDate": "23/09/2016 - 21:45",
   "gameHomeTeam": "Toulouse",
   "gameScore": "2 - 0",
-  "summaryLength": "03:12"
+  "summaryLength": "03:12",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 393.0,
+      "durationSecond": 2718.0
+    },
+    "2": {
+      "startSecond": 420.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

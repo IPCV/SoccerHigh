@@ -132,5 +132,15 @@
   "gameDate": "14/04/2017 - 21:45",
   "gameHomeTeam": "Angers",
   "gameScore": "0 - 2",
-  "summaryLength": "03:18"
+  "summaryLength": "03:18",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 352.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 379.0,
+      "durationSecond": 2760.0
+    }
+  }
 }

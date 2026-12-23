@@ -157,5 +157,15 @@
   "gameDate": "05/11/2016 - 22:45",
   "gameHomeTeam": "Napoli",
   "gameScore": "1 - 1",
-  "summaryLength": "03:52"
+  "summaryLength": "03:52",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 621.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 391.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

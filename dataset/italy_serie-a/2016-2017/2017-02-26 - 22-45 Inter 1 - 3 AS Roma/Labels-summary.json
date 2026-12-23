@@ -162,5 +162,15 @@
   "gameDate": "26/02/2017 - 22:45",
   "gameHomeTeam": "Inter",
   "gameScore": "1 - 3",
-  "summaryLength": "03:36"
+  "summaryLength": "03:36",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 215.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 158.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

@@ -117,5 +117,15 @@
   "gameDate": "04/10/2015 - 21:30",
   "gameHomeTeam": "Atl. Madrid",
   "gameScore": "1 - 1",
-  "summaryLength": "02:50"
+  "summaryLength": "02:50",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 409.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 69.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

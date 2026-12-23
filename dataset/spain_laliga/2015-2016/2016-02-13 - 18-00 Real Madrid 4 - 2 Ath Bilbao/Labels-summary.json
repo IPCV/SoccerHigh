@@ -132,5 +132,15 @@
   "gameDate": "13/02/2016 - 18:00",
   "gameHomeTeam": "Real Madrid",
   "gameScore": "4 - 2",
-  "summaryLength": "03:21"
+  "summaryLength": "03:21",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 373.0,
+      "durationSecond": 2758.0
+    },
+    "2": {
+      "startSecond": 106.0,
+      "durationSecond": 2751.0
+    }
+  }
 }

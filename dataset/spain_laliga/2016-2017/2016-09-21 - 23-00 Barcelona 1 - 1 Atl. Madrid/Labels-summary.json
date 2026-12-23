@@ -77,5 +77,15 @@
   "gameDate": "21/09/2016 - 23:00",
   "gameHomeTeam": "Barcelona",
   "gameScore": "1 - 1",
-  "summaryLength": "01:30"
+  "summaryLength": "01:30",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 349.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 301.0,
+      "durationSecond": 2760.0
+    }
+  }
 }

@@ -112,5 +112,15 @@
   "gameDate": "10/02/2017 - 22:45",
   "gameHomeTeam": "Bordeaux",
   "gameScore": "0 - 3",
-  "summaryLength": "02:58"
+  "summaryLength": "02:58",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 259.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 189.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

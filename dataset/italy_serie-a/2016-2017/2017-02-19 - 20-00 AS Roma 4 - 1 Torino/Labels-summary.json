@@ -157,5 +157,15 @@
   "gameDate": "19/02/2017 - 20:00",
   "gameHomeTeam": "AS Roma",
   "gameScore": "4 - 1",
-  "summaryLength": "03:54"
+  "summaryLength": "03:54",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 357.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 172.0,
+      "durationSecond": 2814.0
+    }
+  }
 }

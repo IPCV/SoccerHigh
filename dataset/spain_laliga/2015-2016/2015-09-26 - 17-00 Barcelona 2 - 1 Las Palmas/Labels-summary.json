@@ -122,5 +122,15 @@
   "gameDate": "26/09/2015 - 17:00",
   "gameHomeTeam": "Barcelona",
   "gameScore": "2 - 1",
-  "summaryLength": "03:09"
+  "summaryLength": "03:09",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 312.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 10.0,
+      "durationSecond": 2880.0
+    }
+  }
 }

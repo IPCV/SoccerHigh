@@ -137,5 +137,15 @@
   "gameDate": "19/04/2015 - 21:45",
   "gameHomeTeam": "Inter",
   "gameScore": "0 - 0",
-  "summaryLength": "03:23"
+  "summaryLength": "03:23",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 139.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 216.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

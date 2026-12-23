@@ -92,5 +92,15 @@
   "gameDate": "08/04/2017 - 21:45",
   "gameHomeTeam": "Malaga",
   "gameScore": "2 - 0",
-  "summaryLength": "01:41"
+  "summaryLength": "01:41",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 448.0,
+      "durationSecond": 2732.0
+    },
+    "2": {
+      "startSecond": 119.0,
+      "durationSecond": 2757.0
+    }
+  }
 }

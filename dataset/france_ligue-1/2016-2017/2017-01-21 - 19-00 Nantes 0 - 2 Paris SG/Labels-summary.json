@@ -162,5 +162,15 @@
   "gameDate": "21/01/2017 - 19:00",
   "gameHomeTeam": "Nantes",
   "gameScore": "0 - 2",
-  "summaryLength": "03:07"
+  "summaryLength": "03:07",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 325.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 270.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

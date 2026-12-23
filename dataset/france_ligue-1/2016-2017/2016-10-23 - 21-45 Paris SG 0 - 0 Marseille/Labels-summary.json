@@ -142,5 +142,15 @@
   "gameDate": "23/10/2016 - 21:45",
   "gameHomeTeam": "Paris SG",
   "gameScore": "0 - 0",
-  "summaryLength": "02:58"
+  "summaryLength": "02:58",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 331.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 697.0,
+      "durationSecond": 2770.0
+    }
+  }
 }

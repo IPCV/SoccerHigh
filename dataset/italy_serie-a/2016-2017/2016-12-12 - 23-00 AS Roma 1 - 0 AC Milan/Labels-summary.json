@@ -162,5 +162,15 @@
   "gameDate": "12/12/2016 - 23:00",
   "gameHomeTeam": "AS Roma",
   "gameScore": "1 - 0",
-  "summaryLength": "03:39"
+  "summaryLength": "03:39",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 249.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 184.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

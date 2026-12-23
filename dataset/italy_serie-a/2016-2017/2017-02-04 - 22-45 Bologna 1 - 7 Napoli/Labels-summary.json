@@ -202,5 +202,15 @@
   "gameDate": "04/02/2017 - 22:45",
   "gameHomeTeam": "Bologna",
   "gameScore": "1 - 7",
-  "summaryLength": "03:50"
+  "summaryLength": "03:50",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 444.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 205.0,
+      "durationSecond": 2710.0
+    }
+  }
 }

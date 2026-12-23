@@ -62,5 +62,15 @@
   "gameDate": "15/04/2017 - 17:15",
   "gameHomeTeam": "Gijon",
   "gameScore": "2 - 3",
-  "summaryLength": "01:57"
+  "summaryLength": "01:57",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 338.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 113.0,
+      "durationSecond": 2849.0
+    }
+  }
 }

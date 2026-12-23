@@ -92,5 +92,15 @@
   "gameDate": "30/04/2016 - 17:00",
   "gameHomeTeam": "Real Sociedad",
   "gameScore": "0 - 1",
-  "summaryLength": "02:50"
+  "summaryLength": "02:50",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 324.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 96.0,
+      "durationSecond": 2700.0
+    }
+  }
 }

@@ -77,5 +77,15 @@
   "gameDate": "18/03/2017 - 18:15",
   "gameHomeTeam": "Ath Bilbao",
   "gameScore": "1 - 2",
-  "summaryLength": "01:44"
+  "summaryLength": "01:44",
+  "trimmedVideos": {
+    "1": {
+      "startSecond": 535.0,
+      "durationSecond": 2700.0
+    },
+    "2": {
+      "startSecond": 202.0,
+      "durationSecond": 2922.0
+    }
+  }
 }
