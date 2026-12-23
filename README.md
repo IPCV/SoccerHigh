@@ -32,14 +32,14 @@ To run the baseline model, check the code [README](https://github.com/IPCV/Socce
 
 ## 📊 Results
 
-Results of the released checkpoints on the test split, with the current evaluation code (`code/test.py`):
+Results of the released checkpoints on the test split:
 
-| Backbone | Precision | Recall | F1 | F1@T |
-|---|---|---|---|---|
-| VideoMAEv2-Giant | 0.5184 | 0.3416 | 0.4118 | 0.3946 |
-| VideoMAEv2-Small | 0.4893 | 0.2837 | 0.3592 | 0.3516 |
-
-These are higher than in the paper (F1 0.3956 for Giant) because of a bug fixed in the evaluation in [`23f7c64`](https://github.com/IPCV/SoccerHigh/commit/23f7c64); the checkpoints are the same. The evaluation code of [`a0d9bfa`](https://github.com/IPCV/SoccerHigh/tree/a0d9bfa) reproduces the paper results.
+| Code version | Backbone | Precision | Recall | F1 | F1@T |
+|---|---|---|---|---|---|
+| [`a0d9bfa`](https://github.com/IPCV/SoccerHigh/tree/v1.0-paper) (paper) | VideoMAEv2-Giant | 0.4794 | 0.3367 | 0.3956 | 0.3882 |
+| | VideoMAEv2-Small | 0.4421 | 0.2799 | 0.3428 | 0.3344 |
+| [`0c449ba`](https://github.com/IPCV/SoccerHigh/tree/0c449ba) | VideoMAEv2-Giant | 0.5184 | 0.3416 | 0.4118 | 0.3946 |
+| | VideoMAEv2-Small | 0.4893 | 0.2837 | 0.3592 | 0.3516 |
 
 ---
 
