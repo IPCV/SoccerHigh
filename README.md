@@ -69,7 +69,7 @@ If you use this code or dataset in your research, please cite:
 ## 🛡️ License
 
 - **Code**: MIT license, see [LICENSE](LICENSE).
-- **Dataset annotations** (`dataset/`) and **model checkpoints** (`code/weights/`): Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0), see [LICENSE-CC-BY-NC-SA-4.0](LICENSE-CC-BY-NC-SA-4.0).
+- **Dataset annotations** (`dataset/`) and **model checkpoints** ([Hugging Face](https://huggingface.co/imva-upf/SoccerHigh)): Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0), see [LICENSE-CC-BY-NC-SA-4.0](LICENSE-CC-BY-NC-SA-4.0).
 - Third-party code keeps its own license: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 - The SoccerNet videos are not part of this repository; their use is subject to the SoccerNet terms.
 

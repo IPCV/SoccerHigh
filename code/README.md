@@ -43,7 +43,7 @@ code/
 │   ├── videomaev2.py                     # VideoMAEv2 implementation (feature extraction)
 ├── scripts/                 
 │   ├── extract_videomae_features.py      # Script to extract the VideoMAEv2 frames and features from the videos
-├── weights/
+├── weights/                              # Downloaded from Hugging Face (see Preparation)
 │   ├── Baseline_VideoMAEv2-Giant.ckpt    # Baseline checkpoint using the VideoMAEv2 giant backbone 
 │   ├── Baseline_VideoMAEv2-Small.ckpt    # Baseline checkpoint using the VideoMAEv2 small backbone       
 ├── predict.py                            # Inference script
@@ -87,6 +87,14 @@ Use `"*_HQ_224p_VideoMAEv2_SmallFromGiant_K710_384.npy"` for VideoMAEv2-Small. I
 
 ```bash
 ln -s /path/to/your/dataset data
+```
+
+**3. Download the checkpoints**:
+
+The released checkpoints are on [Hugging Face](https://huggingface.co/imva-upf/SoccerHigh). Download them into `weights/`, where `test.py` and `predict.py` look for them:
+
+```bash
+huggingface-cli download imva-upf/SoccerHigh --include "*.ckpt" --local-dir weights
 ```
 
 ---
@@ -186,4 +194,4 @@ If you use this code for a scientific publication, please reference the original
 
 ## 🛡️ License
 
-This code is licensed under the MIT license: see [LICENSE](../LICENSE). The model checkpoints in `weights/` are licensed under CC BY-NC-SA 4.0: see [LICENSE-CC-BY-NC-SA-4.0](../LICENSE-CC-BY-NC-SA-4.0).
+This code is licensed under the MIT license: see [LICENSE](../LICENSE). The model checkpoints, downloaded into `weights/`, are licensed under CC BY-NC-SA 4.0: see [LICENSE-CC-BY-NC-SA-4.0](../LICENSE-CC-BY-NC-SA-4.0).

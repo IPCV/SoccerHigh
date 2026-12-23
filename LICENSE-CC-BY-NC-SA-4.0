@@ -1,7 +1,7 @@
 SoccerHigh: A Benchmark Dataset for Automatic Soccer Video Summarization
 Copyright (c) 2025 Artur Díaz-Juan, Coloma Ballester, Gloria Haro
 
-The dataset annotations (dataset/) and the model checkpoints (code/weights/) in this repository
+The dataset annotations (dataset/) and the model checkpoints (https://huggingface.co/imva-upf/SoccerHigh)
 are licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
 license (CC BY-NC-SA 4.0), reproduced below.
 https://creativecommons.org/licenses/by-nc-sa/4.0/

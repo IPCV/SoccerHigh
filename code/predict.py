@@ -30,7 +30,8 @@ def main(config: DictConfig):
         
     # Assure checkpoint exists
     if not os.path.exists(config.checkpoint):
-        print(f"Error: The path '{config.checkpoint}' does not exist.")
+        print(f"Error: The path '{config.checkpoint}' does not exist. The released checkpoints are on Hugging Face: "
+              "huggingface-cli download imva-upf/SoccerHigh --include '*.ckpt' --local-dir weights")
         sys.exit(1)
     else:
         checkpoint_path = config.checkpoint
